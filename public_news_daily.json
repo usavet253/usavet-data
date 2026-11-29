@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-11-28",
-  "generated_at": "2026-11-28T21:04:01.931828+00:00",
+  "as_of": "2026-11-29",
+  "generated_at": "2026-11-29T21:24:02.564035+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -23,7 +23,7 @@
       "name": "Military Family Readiness",
       "story_ids": [
         "3c1bc91126da052ca6f2",
-        "be19dfcc59f805c51528"
+        "8dca30b9a71db43c4a97"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -35,7 +35,6 @@
       "key": "cost_of_living",
       "name": "Cost of Living",
       "story_ids": [
-        "93c0d5be8d087c0d4396",
         "8c28340ccdf6dd97a1e2"
       ],
       "coverage_status": "selected_context",
@@ -47,14 +46,12 @@
     {
       "key": "housing_stability",
       "name": "Housing Stability",
-      "story_ids": [
-        "0352a612ab5dd17cf1fe"
-      ],
-      "coverage_status": "selected_context",
+      "story_ids": [],
+      "coverage_status": "no_suitable_story",
       "audience": "Veterans facing housing instability; housing and community partners",
       "domain_context": "Housing support can connect rental assistance with care and case management.",
       "planning_option": "Confirm local housing referral routes, eligibility and available capacity with the responsible provider.",
-      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
+      "watch_next": "No source-backed follow-up can be specified from the material available for this domain."
     },
     {
       "key": "healthcare_system",
@@ -105,27 +102,15 @@
       ]
     },
     {
-      "id": "be19dfcc59f805c51528",
-      "title": "Navy veteran creates free Space-A travel tool for adventurous military families",
-      "source_host": "militaryfamilies.com",
-      "source_url": "https://militaryfamilies.com/military-travel/navy-veteran-creates-free-space-a-travel-tool-for-adventurous-military-families",
+      "id": "8dca30b9a71db43c4a97",
+      "title": "Fort Buchanan Brings Military Community Together for Thanksgiving",
+      "source_host": "www.war.gov",
+      "source_url": "https://www.war.gov/News/News-Stories/Article/Article/4659988/fort-buchanan-brings-military-community-together-for-thanksgiving",
       "source_published_at": "2026-11-25",
       "content_label": "Recent source context",
-      "excerpt": "What started as a retired sailor’s hobby project has turned into a resource to help military families navigate Space-A travel. John Coker, affectionately known as ...",
+      "excerpt": "Military leaders at Fort Buchanan, Puerto Rico, served Thanksgiving lunch to service members and civilians, bringing the military community together and recognizing the sacrifices of ...",
       "domains": [
         "military_family_readiness"
-      ]
-    },
-    {
-      "id": "93c0d5be8d087c0d4396",
-      "title": "The service has said",
-      "source_host": "www.af.mil",
-      "source_url": "https://www.af.mil/News/Article-Display/Article/4484901/air-force-boeing-accelerate-kc-46-upgrades-to-target-readiness",
-      "source_published_at": "2026-11-25",
-      "content_label": "Recent source context",
-      "excerpt": "the main issues keeping KC-46s from being ready to fly are the reliability of the aerial refueling system and parts shortages. In May, the Air ...",
-      "domains": [
-        "cost_of_living"
       ]
     },
     {
@@ -138,18 +123,6 @@
       "excerpt": "Secretary of War Pete Hegseth announced a Warrior Pay Modernization initiative that will serve as a comprehensive transformation of military pay systems to ensure warfighters ...",
       "domains": [
         "cost_of_living"
-      ]
-    },
-    {
-      "id": "0352a612ab5dd17cf1fe",
-      "title": "Hundreds of Florida Air Force Base Residents Sue Over Mold, ‘Unsafe’ Housing",
-      "source_host": "biztoc.com",
-      "source_url": "https://biztoc.com/x/4f62bb21efca79fc",
-      "source_published_at": "2026-11-25",
-      "content_label": "Recent source context",
-      "excerpt": "More than 100 military families living at Tampa's MacDill Air Force Base are suing over allegedly unsafe housing conditions and toxic mold in their homes, ...",
-      "domains": [
-        "housing_stability"
       ]
     },
     {
