@@ -2,13 +2,13 @@
   "schema_version": "1.0.0",
   "artifact_type": "public_signal_guide",
   "generated_by": "guide_builder.py",
-  "generated_at": "2026-11-28T21:03:13Z",
-  "as_of": "2026-11-28",
-  "public_data_generated_at": "2026-11-28T20:59:38Z",
+  "generated_at": "2026-11-29T21:23:16Z",
+  "as_of": "2026-11-29",
+  "public_data_generated_at": "2026-11-29T21:20:40Z",
   "source": "public_safe_signal_guide_builder",
-  "current_score": 50.4,
-  "status_band": "Balanced / Watch",
-  "trend": "improving",
+  "current_score": 49.61,
+  "status_band": "Elevated Pressure",
+  "trend": "declining",
   "source_quality": "High Confidence / Intake Watch",
   "pressure_watch_domains": [
     "Benefits",
@@ -16,111 +16,111 @@
     "Military Family Readiness"
   ],
   "stabilizing_domains": [
-    "Housing Stability",
-    "Employment"
+    "Employment",
+    "Housing Stability"
   ],
-  "plain_language_summary": "The current system remains in Balanced / Watch, with a improving trend. Pressure is concentrated in Benefits, Cost of Living, and Military Family Readiness, while Housing Stability and Employment are helping stabilize the broader reading. The overall score improved by 0.79 points compared with the prior available public reading.",
-  "homepage_script": "Welcome to USAVET.AI. The current system reading is Balanced / Watch, with a improving trend. That means the overall signal remains inside the watch range, but pressure is visible in specific areas. The main pressure-watch domains are Benefits, Cost of Living, and Military Family Readiness. Housing Stability and Employment are currently helping stabilize the broader reading. The key watch point is whether pressure remains concentrated, continues to decline, or begins spreading into other domains. USAVET.AI explains public system conditions and does not make benefits, clinical, legal, funding, or policy decisions.",
+  "plain_language_summary": "The current system remains in Elevated Pressure, with a declining trend. Pressure is concentrated in Benefits, Cost of Living, and Military Family Readiness, while Employment and Housing Stability are helping stabilize the broader reading. The overall score declined by 0.79 points compared with the prior available public reading.",
+  "homepage_script": "Welcome to USAVET.AI. The current system reading is Elevated Pressure, with a declining trend. That means the overall signal remains inside the watch range, but pressure is visible in specific areas. The main pressure-watch domains are Benefits, Cost of Living, and Military Family Readiness. Employment and Housing Stability are currently helping stabilize the broader reading. The key watch point is whether pressure remains concentrated, continues to decline, or begins spreading into other domains. USAVET.AI explains public system conditions and does not make benefits, clinical, legal, funding, or policy decisions.",
   "signal_validation_alignment": {
-    "what_is_happening": "The current public signal is Balanced / Watch with a improving trend.",
+    "what_is_happening": "The current public signal is Elevated Pressure with a declining trend.",
     "why_it_is_happening": "Some domains are creating pressure while stronger domains are offsetting part of that pressure.",
-    "what_is_holding_steady": "Housing Stability and Employment are the strongest current stabilizers. Domains with little movement remain visible but are not necessarily driving the latest change.",
+    "what_is_holding_steady": "Employment and Housing Stability are the strongest current stabilizers. Domains with little movement remain visible but are not necessarily driving the latest change.",
     "what_to_watch_next": "Watch whether pressure remains clustered, whether the trend continues or stabilizes, and whether stabilizing domains remain strong enough to offset pressure-watch areas."
   },
   "movement_summary": {
-    "prior_as_of": "2026-11-27",
-    "prior_score": 49.61,
-    "current_score": 50.4,
-    "overall_delta": 0.79,
-    "plain_language": "The overall score improved by 0.79 points compared with the prior available public reading.",
+    "prior_as_of": "2026-11-28",
+    "prior_score": 50.4,
+    "current_score": 49.61,
+    "overall_delta": -0.79,
+    "plain_language": "The overall score declined by 0.79 points compared with the prior available public reading.",
     "current_input_governance_note": "",
     "domain_deltas": {
-      "housing_stability": 3.35,
-      "employment": 0.07,
-      "military_family_readiness": -3.98,
-      "cost_of_living": -0.24,
-      "healthcare_system": 5.81,
-      "benefits": -0.25
+      "housing_stability": -1.66,
+      "employment": 0.44,
+      "military_family_readiness": -3.02,
+      "cost_of_living": 1.28,
+      "healthcare_system": 0.52,
+      "benefits": -2.32
     }
   },
   "domain_summaries": [
     {
       "domain_key": "benefits",
       "domain_name": "Benefits",
-      "score": 30.79,
+      "score": 28.47,
       "status_band": "High Pressure",
       "role": "pressure_watch",
-      "delta": -0.25,
-      "signals": 22,
-      "events": 22,
-      "delta_signals": 0,
-      "plain_language": "Benefits is a current pressure-watch domain at 30.79.",
-      "movement": "Benefits declined by 0.25 points compared with the prior public reading."
+      "delta": -2.32,
+      "signals": 27,
+      "events": 27,
+      "delta_signals": 6,
+      "plain_language": "Benefits is a current pressure-watch domain at 28.47.",
+      "movement": "Benefits declined by 2.32 points compared with the prior public reading."
     },
     {
       "domain_key": "cost_of_living",
       "domain_name": "Cost of Living",
-      "score": 40.29,
+      "score": 41.57,
       "status_band": "Elevated Pressure",
       "role": "pressure_watch",
-      "delta": -0.24,
-      "signals": 20,
-      "events": 20,
-      "delta_signals": 0,
-      "plain_language": "Cost of Living is a current pressure-watch domain at 40.29.",
-      "movement": "Cost of Living declined by 0.24 points compared with the prior public reading."
+      "delta": 1.28,
+      "signals": 17,
+      "events": 17,
+      "delta_signals": -3,
+      "plain_language": "Cost of Living is a current pressure-watch domain at 41.57.",
+      "movement": "Cost of Living improved by 1.28 points compared with the prior public reading."
     },
     {
       "domain_key": "military_family_readiness",
       "domain_name": "Military Family Readiness",
-      "score": 55.9,
+      "score": 52.88,
       "status_band": "Balanced / Watch",
       "role": "monitor",
-      "delta": -3.98,
-      "signals": 75,
-      "events": 75,
-      "delta_signals": -18,
-      "plain_language": "Military Family Readiness is in the watch range at 55.90.",
-      "movement": "Military Family Readiness declined by 3.98 points compared with the prior public reading."
+      "delta": -3.02,
+      "signals": 65,
+      "events": 65,
+      "delta_signals": -9,
+      "plain_language": "Military Family Readiness is in the watch range at 52.88.",
+      "movement": "Military Family Readiness declined by 3.02 points compared with the prior public reading."
     },
     {
       "domain_key": "healthcare_system",
       "domain_name": "Healthcare System",
-      "score": 56.72,
+      "score": 57.24,
       "status_band": "Balanced / Watch",
       "role": "monitor",
-      "delta": 5.81,
-      "signals": 20,
-      "events": 20,
+      "delta": 0.52,
+      "signals": 19,
+      "events": 19,
       "delta_signals": -1,
-      "plain_language": "Healthcare System is in the watch range at 56.72.",
-      "movement": "Healthcare System improved by 5.81 points compared with the prior public reading."
-    },
-    {
-      "domain_key": "employment",
-      "domain_name": "Employment",
-      "score": 58.4,
-      "status_band": "Balanced / Watch",
-      "role": "monitor",
-      "delta": 0.07,
-      "signals": 25,
-      "events": 25,
-      "delta_signals": -1,
-      "plain_language": "Employment is in the watch range at 58.40.",
-      "movement": "Employment improved by 0.07 points compared with the prior public reading."
+      "plain_language": "Healthcare System is in the watch range at 57.24.",
+      "movement": "Healthcare System improved by 0.52 points compared with the prior public reading."
     },
     {
       "domain_key": "housing_stability",
       "domain_name": "Housing Stability",
-      "score": 60.29,
-      "status_band": "Stable",
-      "role": "stabilizer",
-      "delta": 3.35,
+      "score": 58.63,
+      "status_band": "Balanced / Watch",
+      "role": "monitor",
+      "delta": -1.66,
       "signals": 14,
       "events": 14,
-      "delta_signals": -3,
-      "plain_language": "Housing Stability is currently helping stabilize the broader reading at 60.29.",
-      "movement": "Housing Stability improved by 3.35 points compared with the prior public reading."
+      "delta_signals": 0,
+      "plain_language": "Housing Stability is in the watch range at 58.63.",
+      "movement": "Housing Stability declined by 1.66 points compared with the prior public reading."
+    },
+    {
+      "domain_key": "employment",
+      "domain_name": "Employment",
+      "score": 58.84,
+      "status_band": "Balanced / Watch",
+      "role": "monitor",
+      "delta": 0.44,
+      "signals": 20,
+      "events": 20,
+      "delta_signals": -5,
+      "plain_language": "Employment is in the watch range at 58.84.",
+      "movement": "Employment improved by 0.44 points compared with the prior public reading."
     }
   ],
   "what_to_watch_next": [
@@ -141,12 +141,12 @@
     {
       "id": "what_is_happening",
       "label": "What is happening now?",
-      "answer": "The current USAVET.AI signal is Balanced / Watch with a improving trend. The system remains inside the watch range, but pressure is concentrated in specific domains."
+      "answer": "The current USAVET.AI signal is Elevated Pressure with a declining trend. The system remains inside the watch range, but pressure is concentrated in specific domains."
     },
     {
       "id": "why_declining",
       "label": "Why is the trend declining?",
-      "answer": "The trend is improving. Current pressure is concentrated in Benefits, Cost of Living, and Military Family Readiness, while Housing Stability and Employment are helping stabilize the broader reading."
+      "answer": "The trend is declining. Current pressure is concentrated in Benefits, Cost of Living, and Military Family Readiness, while Employment and Housing Stability are helping stabilize the broader reading."
     },
     {
       "id": "under_pressure",
@@ -156,7 +156,7 @@
     {
       "id": "stabilizing",
       "label": "What is stabilizing the system?",
-      "answer": "Housing Stability and Employment are currently helping stabilize the overall reading. They help explain why the system remains in the watch band rather than moving into a higher-pressure condition."
+      "answer": "Employment and Housing Stability are currently helping stabilize the overall reading. They help explain why the system remains in the watch band rather than moving into a higher-pressure condition."
     },
     {
       "id": "watch_next",
@@ -171,12 +171,12 @@
     {
       "id": "housing_steady",
       "label": "Why is Housing holding steady?",
-      "answer": "Housing Stability is currently 60.29. If it is holding steady, that means the public housing reading is visible but is not currently driving the latest movement."
+      "answer": "Housing Stability is currently 58.63. If it is holding steady, that means the public housing reading is visible but is not currently driving the latest movement."
     },
     {
       "id": "recent_movement",
       "label": "What changed recently?",
-      "answer": "The overall score improved by 0.79 points compared with the prior available public reading."
+      "answer": "The overall score declined by 0.79 points compared with the prior available public reading."
     },
     {
       "id": "score_boundary",
