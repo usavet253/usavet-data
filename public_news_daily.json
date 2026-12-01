@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-11-29",
-  "generated_at": "2026-11-29T21:24:02.564035+00:00",
+  "as_of": "2026-12-01",
+  "generated_at": "2026-12-01T03:58:59.872311+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -10,20 +10,20 @@
       "key": "benefits",
       "name": "Benefits",
       "story_ids": [
-        "c6779f66895fcd46ab60"
+        "215a57b87f7b779fcbd8"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, dependents and benefits-navigation teams",
       "domain_context": "Benefits navigation can connect eligible households with support across several services.",
       "planning_option": "Review unresolved applications and referral handoffs before promising payment or eligibility.",
-      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
+      "watch_next": "Benefits updates: Look for official VA rate-table revisions, effective dates and affected payment categories; a reference page alone does not announce a change."
     },
     {
       "key": "military_family_readiness",
       "name": "Military Family Readiness",
       "story_ids": [
-        "3c1bc91126da052ca6f2",
-        "8dca30b9a71db43c4a97"
+        "e4eb2ebaa9aee4baedeb",
+        "9c65c6e0f98d325d95d2"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -57,7 +57,7 @@
       "key": "healthcare_system",
       "name": "Healthcare System",
       "story_ids": [
-        "14bda3dca20f2aa10f0f"
+        "635a1ebeee4a16a06319"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
@@ -68,47 +68,49 @@
     {
       "key": "employment",
       "name": "Employment",
-      "story_ids": [],
-      "coverage_status": "no_suitable_story",
+      "story_ids": [
+        "23890bf5c0e164791447"
+      ],
+      "coverage_status": "selected_context",
       "audience": "Veterans, military spouses, employers and workforce partners",
       "domain_context": "Career mobility can connect workforce policy, employers and military-family support.",
       "planning_option": "Check licensing and credential-transfer requirements in the relevant state before advising a career move.",
-      "watch_next": "No source-backed follow-up can be specified from the material available for this domain."
+      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
     }
   ],
   "stories": [
     {
-      "id": "c6779f66895fcd46ab60",
-      "title": "Blood Money: Illegal Claims He was Paid to Murder Elderly Air Force Veteran",
-      "source_host": "www.thegatewaypundit.com",
-      "source_url": "https://www.thegatewaypundit.com/2026/11/blood-money-illegal-claims-he-was-paid-murder",
-      "source_published_at": "2026-11-27",
-      "content_label": "Recent source context",
-      "excerpt": "In June, The Gateway Pundit reported that an illegal alien released into the US by the lawless Biden Regime and protected by California’s dangerous sanctuary ...",
+      "id": "215a57b87f7b779fcbd8",
+      "title": "Current Veterans disability compensation rates",
+      "source_host": "www.va.gov",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates",
+      "source_published_at": "2026-11-02",
+      "content_label": "Background / reference",
+      "excerpt": "Review 2026 Veterans disability compensation rates. Use our compensation benefits rate tables to find your monthly payment amount.",
       "domains": [
         "benefits"
       ]
     },
     {
-      "id": "3c1bc91126da052ca6f2",
-      "title": "Why Thanksgiving Reminds Me of the Heart of Soldiers’ Angels",
-      "source_host": "soldiersangels.org",
-      "source_url": "https://soldiersangels.org/why-thanksgiving-reminds-me-of-the-heart-of-soldiers-angels",
-      "source_published_at": "2026-11-25",
+      "id": "e4eb2ebaa9aee4baedeb",
+      "title": "100 military bases to distribute free Christmas ‘Trees for Troops’",
+      "source_host": "militaryfamilies.com",
+      "source_url": "https://militaryfamilies.com/military-news/100-military-bases-to-distribute-free-christmas-trees-for-troops",
+      "source_published_at": "2026-11-30",
       "content_label": "Recent source context",
-      "excerpt": "This Thanksgiving, Soldiers' Angels President and CEO Amy Palmer reflects on the volunteers, donors, corporate partners, and staff who turn compassion into action. They make ...",
+      "excerpt": "The program that distributes thousands of free Christmas trees annually to service members and their families will begin deliveries to military installations this week. The ...",
       "domains": [
         "military_family_readiness"
       ]
     },
     {
-      "id": "8dca30b9a71db43c4a97",
-      "title": "Fort Buchanan Brings Military Community Together for Thanksgiving",
-      "source_host": "www.war.gov",
-      "source_url": "https://www.war.gov/News/News-Stories/Article/Article/4659988/fort-buchanan-brings-military-community-together-for-thanksgiving",
-      "source_published_at": "2026-11-25",
+      "id": "9c65c6e0f98d325d95d2",
+      "title": "#GivingTuesday with Humana Military: Double the Impact for Military Families",
+      "source_host": "www.militaryfamily.org",
+      "source_url": "https://www.militaryfamily.org/givingtuesday-with-humana-military-double-the-impact-for-military-families",
+      "source_published_at": "2026-11-29",
       "content_label": "Recent source context",
-      "excerpt": "Military leaders at Fort Buchanan, Puerto Rico, served Thanksgiving lunch to service members and civilians, bringing the military community together and recognizing the sacrifices of ...",
+      "excerpt": "This #GivingTuesday, double your impact with Humana and help NMFA provide meaningful support to the military families who serve alongside our nation’s service members.",
       "domains": [
         "military_family_readiness"
       ]
@@ -126,15 +128,27 @@
       ]
     },
     {
-      "id": "14bda3dca20f2aa10f0f",
-      "title": "Bay Pines VA Healthcare System",
-      "source_host": "www.va.gov",
-      "source_url": "https://www.va.gov/bay-pines-health-care",
-      "source_published_at": "",
-      "content_label": "Background / reference",
-      "excerpt": "celebrated one of those patriots as he marked a century of life. Navy Veteran Harlan Springer, a resident of the Community Living Center at the ...",
+      "id": "635a1ebeee4a16a06319",
+      "title": "Majority of listings in Tricare provider directories are inaccurate, watchdog finds",
+      "source_host": "www.militarytimes.com",
+      "source_url": "https://www.militarytimes.com/news/2026/11/30/majority-of-listings-in-tricare-provider-directories-are-inaccurate-watchdog-finds",
+      "source_published_at": "2026-11-30",
+      "content_label": "Recent source context",
+      "excerpt": "A review of Tricare’s network provider directories found that up to 75% of listings have inaccuracies, a problem that could slow down military personnel and ...",
       "domains": [
         "healthcare_system"
+      ]
+    },
+    {
+      "id": "23890bf5c0e164791447",
+      "title": "Franchising 101: What every Veteran should know",
+      "source_host": "vetrepreneur.com",
+      "source_url": "https://vetrepreneur.com/franchise-academy",
+      "source_published_at": "",
+      "content_label": "Background / reference",
+      "excerpt": "— Vetrepreneur virtual event: Dec. 11, 12-1 p.m. ET. G.I. Jobs and Military Friendly virtual job fair — Dec. 17, 12-4 p.m. ET. Job scams: ...",
+      "domains": [
+        "employment"
       ]
     }
   ]
