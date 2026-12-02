@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-01",
-  "generated_at": "2026-12-01T03:58:59.872311+00:00",
+  "as_of": "2026-12-02",
+  "generated_at": "2026-12-02T11:54:54.176621+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -22,8 +22,8 @@
       "key": "military_family_readiness",
       "name": "Military Family Readiness",
       "story_ids": [
-        "e4eb2ebaa9aee4baedeb",
-        "9c65c6e0f98d325d95d2"
+        "0fe53e943070c15ea6bc",
+        "e4eb2ebaa9aee4baedeb"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -57,7 +57,7 @@
       "key": "healthcare_system",
       "name": "Healthcare System",
       "story_ids": [
-        "635a1ebeee4a16a06319"
+        "476e2f7b76a6f247e59c"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
@@ -69,7 +69,7 @@
       "key": "employment",
       "name": "Employment",
       "story_ids": [
-        "23890bf5c0e164791447"
+        "4f2161c5bfe1c74b0326"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, military spouses, employers and workforce partners",
@@ -84,11 +84,23 @@
       "title": "Current Veterans disability compensation rates",
       "source_host": "www.va.gov",
       "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates",
-      "source_published_at": "2026-11-02",
-      "content_label": "Background / reference",
-      "excerpt": "Review 2026 Veterans disability compensation rates. Use our compensation benefits rate tables to find your monthly payment amount.",
+      "source_published_at": "2026-12-02",
+      "content_label": "Published on report date",
+      "excerpt": "Review 2027 Veterans disability compensation rates. Use our compensation benefits rate tables to find your monthly payment amount.",
       "domains": [
         "benefits"
+      ]
+    },
+    {
+      "id": "0fe53e943070c15ea6bc",
+      "title": "Can Military Spouses Get Unemployment After a PCS?",
+      "source_host": "www.military.com",
+      "source_url": "https://www.military.com/can-military-spouses-get-unemployment-after-a-pcs-a-state-by-state-look",
+      "source_published_at": "2026-11-30",
+      "content_label": "Recent source context",
+      "excerpt": "Leaving a job for PCS orders? Learn which states offer military spouse unemployment, where to file, and what to do if you’re denied",
+      "domains": [
+        "military_family_readiness"
       ]
     },
     {
@@ -99,18 +111,6 @@
       "source_published_at": "2026-11-30",
       "content_label": "Recent source context",
       "excerpt": "The program that distributes thousands of free Christmas trees annually to service members and their families will begin deliveries to military installations this week. The ...",
-      "domains": [
-        "military_family_readiness"
-      ]
-    },
-    {
-      "id": "9c65c6e0f98d325d95d2",
-      "title": "#GivingTuesday with Humana Military: Double the Impact for Military Families",
-      "source_host": "www.militaryfamily.org",
-      "source_url": "https://www.militaryfamily.org/givingtuesday-with-humana-military-double-the-impact-for-military-families",
-      "source_published_at": "2026-11-29",
-      "content_label": "Recent source context",
-      "excerpt": "This #GivingTuesday, double your impact with Humana and help NMFA provide meaningful support to the military families who serve alongside our nation’s service members.",
       "domains": [
         "military_family_readiness"
       ]
@@ -128,10 +128,10 @@
       ]
     },
     {
-      "id": "635a1ebeee4a16a06319",
+      "id": "476e2f7b76a6f247e59c",
       "title": "Majority of listings in Tricare provider directories are inaccurate, watchdog finds",
-      "source_host": "www.militarytimes.com",
-      "source_url": "https://www.militarytimes.com/news/2026/11/30/majority-of-listings-in-tricare-provider-directories-are-inaccurate-watchdog-finds",
+      "source_host": "www.armytimes.com",
+      "source_url": "https://www.armytimes.com/news/your-army/2026/11/30/majority-of-listings-in-tricare-provider-directories-are-inaccurate-watchdog-finds",
       "source_published_at": "2026-11-30",
       "content_label": "Recent source context",
       "excerpt": "A review of Tricare’s network provider directories found that up to 75% of listings have inaccuracies, a problem that could slow down military personnel and ...",
@@ -140,13 +140,13 @@
       ]
     },
     {
-      "id": "23890bf5c0e164791447",
-      "title": "Franchising 101: What every Veteran should know",
-      "source_host": "vetrepreneur.com",
-      "source_url": "https://vetrepreneur.com/franchise-academy",
-      "source_published_at": "",
-      "content_label": "Background / reference",
-      "excerpt": "— Vetrepreneur virtual event: Dec. 11, 12-1 p.m. ET. G.I. Jobs and Military Friendly virtual job fair — Dec. 17, 12-4 p.m. ET. Job scams: ...",
+      "id": "4f2161c5bfe1c74b0326",
+      "title": "Hiring Veterans: Jobs of the week for Nov. 30, 2026",
+      "source_host": "news.va.gov",
+      "source_url": "https://news.va.gov/151350/hiring-veterans-jobs-week-nov-30-2026",
+      "source_published_at": "2026-11-30",
+      "content_label": "Recent source context",
+      "excerpt": "This jobs of the week post includes listings for the week of Nov. 30, 2026. We will continue to post relevant listings as we receive ...",
       "domains": [
         "employment"
       ]

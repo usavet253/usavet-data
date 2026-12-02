@@ -1,22 +1,22 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_topic_daily",
-  "as_of": "2026-12-01",
-  "generated_at": "2026-12-01T03:59:00.583990+00:00",
-  "overall_score": 52.13,
+  "as_of": "2026-12-02",
+  "generated_at": "2026-12-02T11:54:54.946166+00:00",
+  "overall_score": 52.44,
   "coverage_note": "Automated reader explanations from saved EagleONE outputs. Selected source records do not independently verify claims or establish the cause of a score change.",
   "domains": [
     {
       "key": "benefits",
       "name": "Benefits",
-      "score": 33.49,
-      "prior_score": 28.47,
-      "delta": 5.02,
-      "prior_as_of": "2026-11-29",
+      "score": 31.88,
+      "prior_score": 33.49,
+      "delta": -1.61,
+      "prior_as_of": "2026-12-01",
       "scope": "Access to benefits, compensation, and benefits-navigation support.",
-      "reading_meaning": "EagleONE's published reading is 33.49. It describes the model's assessment of this domain rather than every household's experience.",
+      "reading_meaning": "EagleONE's published reading is 31.88. It describes the model's assessment of this domain rather than every household's experience.",
       "what_informed": "Selected records associated with this topic come from www.vfw.org, www.va.gov. The dated titles below identify their subjects. Reference pages and indicators are included alongside stories; their presence alone does not establish a new event or explain the full score.",
-      "comparison_text": "The report dated 2026-12-01 records 33.49, compared with 28.47 in the report dated 2026-11-29. The reported change is +5.02 points.",
+      "comparison_text": "The report dated 2026-12-02 records 31.88, compared with 33.49 in the report dated 2026-12-01. The reported change is -1.61 points.",
       "why_it_matters": "Benefits information can affect household income and planning. Relevance depends on the benefit and household circumstances.",
       "sources": [
         {
@@ -25,7 +25,7 @@
           "publisher": "www.vfw.org",
           "url": "https://www.vfw.org/join/vfw-auxiliary",
           "published": "",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         },
         {
@@ -34,7 +34,7 @@
           "publisher": "www.va.gov",
           "url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2025",
           "published": "",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         },
         {
@@ -42,17 +42,8 @@
           "title": "Current Veterans disability compensation rates",
           "publisher": "www.va.gov",
           "url": "https://www.va.gov/disability/compensation-rates/veteran-rates/",
-          "published": "2026-11-02",
-          "captured": "2026-12-01",
-          "source_type": "source_reference"
-        },
-        {
-          "id": "29db71313ef39e439b89",
-          "title": "Past rates: 2023",
-          "publisher": "www.va.gov",
-          "url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2023",
-          "published": "",
-          "captured": "2026-12-01",
+          "published": "2026-12-02",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         },
         {
@@ -61,14 +52,23 @@
           "publisher": "www.va.gov",
           "url": "https://www.va.gov/disability/compensation-rates/veteran-rates/past-rates-2024",
           "published": "",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
+          "source_type": "source_reference"
+        },
+        {
+          "id": "ee24347a5d9b1b14b9b6",
+          "title": "Mental Wellness",
+          "publisher": "www.vfw.org",
+          "url": "https://www.vfw.org/assistance/mental-wellness",
+          "published": "",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         }
       ],
       "questions": [
         {
           "question": "Does this reading mean my benefits changed?",
-          "answer": "A domain reading alone does not establish a change to your payments, eligibility, or claim. Check the linked benefit information and any official notice that applies to you. The report dated 2026-12-01 records 33.49, compared with 28.47 in the report dated 2026-11-29. The reported change is +5.02 points.",
+          "answer": "A domain reading alone does not establish a change to your payments, eligibility, or claim. Check the linked benefit information and any official notice that applies to you. The report dated 2026-12-02 records 31.88, compared with 33.49 in the report dated 2026-12-01. The reported change is -1.61 points.",
           "source_ids": []
         },
         {
@@ -85,14 +85,14 @@
     {
       "key": "military_family_readiness",
       "name": "Military Family Readiness",
-      "score": 63.43,
-      "prior_score": 52.88,
-      "delta": 10.55,
-      "prior_as_of": "2026-11-29",
+      "score": 67.78,
+      "prior_score": 63.43,
+      "delta": 4.35,
+      "prior_as_of": "2026-12-01",
       "scope": "Conditions supporting military households through moves, deployment, caregiving, and everyday responsibilities.",
-      "reading_meaning": "EagleONE's published reading is 63.43. It describes the model's assessment of this domain rather than every household's experience.",
-      "what_informed": "Selected records associated with this topic come from www.militaryfamily.org, www.war.gov. The dated titles below identify their subjects. Reference pages and indicators are included alongside stories; their presence alone does not establish a new event or explain the full score.",
-      "comparison_text": "The report dated 2026-12-01 records 63.43, compared with 52.88 in the report dated 2026-11-29. The reported change is +10.55 points.",
+      "reading_meaning": "EagleONE's published reading is 67.78. It describes the model's assessment of this domain rather than every household's experience.",
+      "what_informed": "Selected records associated with this topic come from www.militaryfamily.org, soldiersangels.org. The dated titles below identify their subjects. Reference pages and indicators are included alongside stories; their presence alone does not establish a new event or explain the full score.",
+      "comparison_text": "The report dated 2026-12-02 records 67.78, compared with 63.43 in the report dated 2026-12-01. The reported change is +4.35 points.",
       "why_it_matters": "Work, childcare, care access, and relocation can interact within a household. The relevant combination differs for each family.",
       "sources": [
         {
@@ -101,7 +101,7 @@
           "publisher": "www.militaryfamily.org",
           "url": "https://www.militaryfamily.org/navy-spouse-lara-morris-on-building-and-sustaining-a-career-in-nursing/",
           "published": "2026-10-04",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         },
         {
@@ -110,7 +110,7 @@
           "publisher": "www.militaryfamily.org",
           "url": "https://www.militaryfamily.org/the-strength-to-begin-again-jacquelines-story-as-a-military-spouse-nurse/",
           "published": "2026-05-31",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         },
         {
@@ -119,7 +119,7 @@
           "publisher": "www.militaryfamily.org",
           "url": "https://www.militaryfamily.org/aislinns-story-nursing-service-and-building-a-career-in-motion/",
           "published": "2026-04-12",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         },
         {
@@ -128,23 +128,23 @@
           "publisher": "www.militaryfamily.org",
           "url": "https://www.militaryfamily.org/the-intersection-of-caregiving-in-military-families/",
           "published": "2026-05-10",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         },
         {
-          "id": "9df7da091180e3835c07",
-          "title": "Fort Buchanan Brings Military Community Together for Thanksgiving",
-          "publisher": "www.war.gov",
-          "url": "https://www.war.gov/News/News-Stories/Article/Article/4659988/fort-buchanan-brings-military-community-together-for-thanksgiving/",
-          "published": "2026-11-25",
-          "captured": "2026-12-01",
+          "id": "170ebedf3e4b3fa07bf6",
+          "title": "How to Adopt-A-Family For The Holidays",
+          "publisher": "soldiersangels.org",
+          "url": "https://soldiersangels.org/how-to-adopt-a-family-for-the-holidays/",
+          "published": "2026-11-12",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         }
       ],
       "questions": [
         {
           "question": "Does this reading describe my family's readiness?",
-          "answer": "It describes conditions assessed across this topic rather than your family's readiness. Consider which developments relate to your location, work, childcare, caregiving, or deployment situation. The report dated 2026-12-01 records 63.43, compared with 52.88 in the report dated 2026-11-29. The reported change is +10.55 points.",
+          "answer": "It describes conditions assessed across this topic rather than your family's readiness. Consider which developments relate to your location, work, childcare, caregiving, or deployment situation. The report dated 2026-12-02 records 67.78, compared with 63.43 in the report dated 2026-12-01. The reported change is +4.35 points.",
           "source_ids": []
         },
         {
@@ -161,14 +161,14 @@
     {
       "key": "cost_of_living",
       "name": "Cost of Living",
-      "score": 41.19,
-      "prior_score": 41.57,
-      "delta": -0.38,
-      "prior_as_of": "2026-11-29",
+      "score": 41.87,
+      "prior_score": 41.19,
+      "delta": 0.68,
+      "prior_as_of": "2026-12-01",
       "scope": "Household affordability and the relationship between expenses and available income.",
-      "reading_meaning": "EagleONE's published reading is 41.19. It describes the model's assessment of this domain rather than every household's experience.",
-      "what_informed": "Selected records associated with this topic come from veteran.com, www.war.gov, thecmp.org. The dated titles below identify their subjects. Reference pages and indicators are included alongside stories; their presence alone does not establish a new event or explain the full score.",
-      "comparison_text": "The report dated 2026-12-01 records 41.19, compared with 41.57 in the report dated 2026-11-29. The reported change is -0.38 points.",
+      "reading_meaning": "EagleONE's published reading is 41.87. It describes the model's assessment of this domain rather than every household's experience.",
+      "what_informed": "Selected records associated with this topic come from veteran.com, www.war.gov. The dated titles below identify their subjects. Reference pages and indicators are included alongside stories; their presence alone does not establish a new event or explain the full score.",
+      "comparison_text": "The report dated 2026-12-02 records 41.87, compared with 41.19 in the report dated 2026-12-01. The reported change is +0.68 points.",
       "why_it_matters": "Housing, food, transportation, childcare, and other expenses affect how far income goes. Compare the information with your own household budget.",
       "sources": [
         {
@@ -177,7 +177,7 @@
           "publisher": "veteran.com",
           "url": "https://veteran.com/2026-basic-allowance-for-housing-bah-rates/",
           "published": "",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         },
         {
@@ -186,7 +186,7 @@
           "publisher": "veteran.com",
           "url": "https://veteran.com/2026-military-pay-charts/",
           "published": "",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         },
         {
@@ -195,7 +195,7 @@
           "publisher": "veteran.com",
           "url": "https://veteran.com/va-disability-pay-dates/",
           "published": "",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         },
         {
@@ -204,23 +204,14 @@
           "publisher": "www.war.gov",
           "url": "https://www.war.gov/News/News-Stories/Article/Article/4660118/hegseth-directs-military-pay-system-modernization-prioritizing-warfighters/",
           "published": "2026-11-25",
-          "captured": "2026-12-01",
-          "source_type": "source_reference"
-        },
-        {
-          "id": "6015879f7b3b64c0ef53",
-          "title": "M14 announcement page",
-          "publisher": "thecmp.org",
-          "url": "https://thecmp.org/l/m14-announcement/",
-          "published": "",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         }
       ],
       "questions": [
         {
           "question": "Does this reading mean my household costs changed?",
-          "answer": "It does not measure your personal expenses. Compare relevant source information with your own income and expenses. A pay or allowance reference alone does not confirm a change in your income. The report dated 2026-12-01 records 41.19, compared with 41.57 in the report dated 2026-11-29. The reported change is -0.38 points.",
+          "answer": "It does not measure your personal expenses. Compare relevant source information with your own income and expenses. A pay or allowance reference alone does not confirm a change in your income. The report dated 2026-12-02 records 41.87, compared with 41.19 in the report dated 2026-12-01. The reported change is +0.68 points.",
           "source_ids": []
         },
         {
@@ -237,14 +228,14 @@
     {
       "key": "housing_stability",
       "name": "Housing",
-      "score": 58.18,
-      "prior_score": 58.63,
-      "delta": -0.45,
-      "prior_as_of": "2026-11-29",
+      "score": 57.7,
+      "prior_score": 58.18,
+      "delta": -0.48,
+      "prior_as_of": "2026-12-01",
       "scope": "Conditions related to maintaining housing, relocating, and accessing housing assistance.",
-      "reading_meaning": "EagleONE's published reading is 58.18. It describes the model's assessment of this domain rather than every household's experience.",
+      "reading_meaning": "EagleONE's published reading is 57.70. It describes the model's assessment of this domain rather than every household's experience.",
       "what_informed": "Selected records associated with this topic come from HUD, nchv.org, www.hudexchange.info. The dated titles below identify their subjects. Reference pages and indicators are included alongside stories; their presence alone does not establish a new event or explain the full score.",
-      "comparison_text": "The report dated 2026-12-01 records 58.18, compared with 58.63 in the report dated 2026-11-29. The reported change is -0.45 points.",
+      "comparison_text": "The report dated 2026-12-02 records 57.70, compared with 58.18 in the report dated 2026-12-01. The reported change is -0.48 points.",
       "why_it_matters": "Rent, deposits, moving costs, and assistance availability can affect household continuity. Local circumstances matter.",
       "sources": [
         {
@@ -253,7 +244,7 @@
           "publisher": "HUD",
           "url": "",
           "published": "",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "indicator"
         },
         {
@@ -262,7 +253,7 @@
           "publisher": "nchv.org",
           "url": "https://nchv.org/veteran-homelessness/",
           "published": "",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         },
         {
@@ -271,7 +262,7 @@
           "publisher": "www.hudexchange.info",
           "url": "https://www.hudexchange.info/programs/cdbg/",
           "published": "",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         },
         {
@@ -280,7 +271,7 @@
           "publisher": "www.hudexchange.info",
           "url": "https://www.hudexchange.info/programs/cpf/",
           "published": "",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         },
         {
@@ -289,14 +280,14 @@
           "publisher": "www.hudexchange.info",
           "url": "https://www.hudexchange.info/programs/coc/",
           "published": "",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         }
       ],
       "questions": [
         {
           "question": "Does this reading describe housing in my area?",
-          "answer": "The domain reading alone does not establish local rent levels or assistance availability. Check each source's geography, reporting period, and program requirements. The report dated 2026-12-01 records 58.18, compared with 58.63 in the report dated 2026-11-29. The reported change is -0.45 points.",
+          "answer": "The domain reading alone does not establish local rent levels or assistance availability. Check each source's geography, reporting period, and program requirements. The report dated 2026-12-02 records 57.70, compared with 58.18 in the report dated 2026-12-01. The reported change is -0.48 points.",
           "source_ids": []
         },
         {
@@ -313,14 +304,14 @@
     {
       "key": "healthcare_system",
       "name": "Health & Care",
-      "score": 53.18,
-      "prior_score": 57.24,
-      "delta": -4.06,
-      "prior_as_of": "2026-11-29",
+      "score": 54.18,
+      "prior_score": 53.18,
+      "delta": 1.0,
+      "prior_as_of": "2026-12-01",
       "scope": "Healthcare-system conditions relevant to finding and navigating care.",
-      "reading_meaning": "EagleONE's published reading is 53.18. It describes the model's assessment of this domain rather than every household's experience.",
-      "what_informed": "Selected records associated with this topic come from VA Facilities, prospect.org, www.militarytimes.com. The dated titles below identify their subjects. Reference pages and indicators are included alongside stories; their presence alone does not establish a new event or explain the full score.",
-      "comparison_text": "The report dated 2026-12-01 records 53.18, compared with 57.24 in the report dated 2026-11-29. The reported change is -4.06 points.",
+      "reading_meaning": "EagleONE's published reading is 54.18. It describes the model's assessment of this domain rather than every household's experience.",
+      "what_informed": "Selected records associated with this topic come from VA Facilities, www.militarytimes.com, www.armytimes.com. The dated titles below identify their subjects. Reference pages and indicators are included alongside stories; their presence alone does not establish a new event or explain the full score.",
+      "comparison_text": "The report dated 2026-12-02 records 54.18, compared with 53.18 in the report dated 2026-12-01. The reported change is +1.00 points.",
       "why_it_matters": "Referrals, travel, coverage, appointment availability, and caregiving responsibilities can affect families differently.",
       "sources": [
         {
@@ -329,17 +320,8 @@
           "publisher": "VA Facilities",
           "url": "",
           "published": "",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "indicator"
-        },
-        {
-          "id": "69ec8cb47b6e002da230",
-          "title": "Veterans’ Mental Health Care Damaged by Trump Neglect",
-          "publisher": "prospect.org",
-          "url": "https://prospect.org/2026/11/27/veterans-mental-health-care-damaged-trump-neglect-va-doug-collins/",
-          "published": "2026-11-27",
-          "captured": "2026-12-01",
-          "source_type": "source_reference"
         },
         {
           "id": "c9ccc1f44675d8d7f5a1",
@@ -347,7 +329,7 @@
           "publisher": "www.militarytimes.com",
           "url": "https://www.militarytimes.com/news/2026/11/12/house-passes-sweeping-veterans-benefits-bill-with-polarizing-tactic/",
           "published": "",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         },
         {
@@ -356,32 +338,41 @@
           "publisher": "www.militarytimes.com",
           "url": "https://www.militarytimes.com/pay-benefits/military-benefits/health-care/2024/07/11/looking-for-a-mental-health-provider-tricares-directory-may-not-help/",
           "published": "",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         },
         {
-          "id": "fc712b298991e2bd0f7b",
+          "id": "f33e538d55653c156677",
           "title": "Majority of listings in Tricare provider directories are inaccurate, watchdog finds",
-          "publisher": "www.militarytimes.com",
-          "url": "https://www.militarytimes.com/news/2026/11/30/majority-of-listings-in-tricare-provider-directories-are-inaccurate-watchdog-finds/",
+          "publisher": "www.armytimes.com",
+          "url": "https://www.armytimes.com/news/your-army/2026/11/30/majority-of-listings-in-tricare-provider-directories-are-inaccurate-watchdog-finds/",
           "published": "2026-11-30",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
+          "source_type": "source_reference"
+        },
+        {
+          "id": "d0e15cbde0f7d5130164",
+          "title": "military personnel",
+          "publisher": "www.militarytimes.com",
+          "url": "https://www.militarytimes.com/news/pentagon-congress/2026/11/20/senator-moves-to-strip-controversial-cuts-from-sweeping-veterans-benefits-bill/",
+          "published": "",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         }
       ],
       "questions": [
         {
           "question": "Does this reading tell me when I can get care?",
-          "answer": "The domain reading does not establish appointment availability at a particular facility. Confirm services, referrals, coverage, and appointment options with the provider. The report dated 2026-12-01 records 53.18, compared with 57.24 in the report dated 2026-11-29. The reported change is -4.06 points.",
+          "answer": "The domain reading does not establish appointment availability at a particular facility. Confirm services, referrals, coverage, and appointment options with the provider. The report dated 2026-12-02 records 54.18, compared with 53.18 in the report dated 2026-12-01. The reported change is +1.00 points.",
           "source_ids": []
         },
         {
           "question": "Which source information can I check in this report?",
-          "answer": "This report lists VA facility indicator; Veterans’ Mental Health Care Damaged by Trump Neglect; medical treatment. Check the recorded dates and open the available source links below. Confirm which details apply to your location and circumstances.",
+          "answer": "This report lists VA facility indicator; medical treatment; when it examined the accuracy of mental health providers in the Tricare directories. Check the recorded dates and open the available source links below. Confirm which details apply to your location and circumstances.",
           "source_ids": [
             "f9916d4bfb774b75edd7",
-            "69ec8cb47b6e002da230",
-            "c9ccc1f44675d8d7f5a1"
+            "c9ccc1f44675d8d7f5a1",
+            "7b89ed8a61ff7413ef63"
           ]
         }
       ]
@@ -389,14 +380,14 @@
     {
       "key": "employment",
       "name": "Work & Careers",
-      "score": 63.33,
-      "prior_score": 58.84,
-      "delta": 4.49,
-      "prior_as_of": "2026-11-29",
+      "score": 61.25,
+      "prior_score": 63.33,
+      "delta": -2.08,
+      "prior_as_of": "2026-12-01",
       "scope": "Employment conditions relevant to veterans, transitioning service members, and military spouses.",
-      "reading_meaning": "EagleONE's published reading is 63.33. It describes the model's assessment of this domain rather than every household's experience.",
-      "what_informed": "Selected records associated with this topic come from Census, www.dol.gov, www.apprenticeship.gov, vetrepreneur.com. The dated titles below identify their subjects. Reference pages and indicators are included alongside stories; their presence alone does not establish a new event or explain the full score.",
-      "comparison_text": "The report dated 2026-12-01 records 63.33, compared with 58.84 in the report dated 2026-11-29. The reported change is +4.49 points.",
+      "reading_meaning": "EagleONE's published reading is 61.25. It describes the model's assessment of this domain rather than every household's experience.",
+      "what_informed": "Selected records associated with this topic come from Census, www.dol.gov, www.apprenticeship.gov. The dated titles below identify their subjects. Reference pages and indicators are included alongside stories; their presence alone does not establish a new event or explain the full score.",
+      "comparison_text": "The report dated 2026-12-02 records 61.25, compared with 63.33 in the report dated 2026-12-01. The reported change is -2.08 points.",
       "why_it_matters": "Job opportunities, licensing, credentials, and relocation can affect income continuity. Requirements vary by occupation and location.",
       "sources": [
         {
@@ -405,7 +396,7 @@
           "publisher": "Census",
           "url": "",
           "published": "",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "indicator"
         },
         {
@@ -414,7 +405,7 @@
           "publisher": "www.dol.gov",
           "url": "https://www.dol.gov/agencies/vets/resources/news",
           "published": "2026-01-30",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         },
         {
@@ -423,23 +414,32 @@
           "publisher": "www.apprenticeship.gov",
           "url": "https://www.apprenticeship.gov/employers/registered-apprenticeship-program",
           "published": "",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         },
         {
-          "id": "f458dc10018ddd3ec148",
-          "title": "Franchising 101: What every Veteran should know",
-          "publisher": "vetrepreneur.com",
-          "url": "https://vetrepreneur.com/franchise-academy/",
+          "id": "aa69d969b6a9f1facf2a",
+          "title": "Health Plans and Benefits",
+          "publisher": "www.dol.gov",
+          "url": "https://www.dol.gov/general/topic/health-plans",
           "published": "",
-          "captured": "2026-12-01",
+          "captured": "2026-12-02",
+          "source_type": "source_reference"
+        },
+        {
+          "id": "4b27b5ae0e38eb282bb3",
+          "title": "Guidance Search",
+          "publisher": "www.dol.gov",
+          "url": "https://www.dol.gov/guidance",
+          "published": "",
+          "captured": "2026-12-02",
           "source_type": "source_reference"
         }
       ],
       "questions": [
         {
           "question": "Does this reading predict whether I will find a job?",
-          "answer": "It assesses employment-related conditions within the model. Your opportunities depend on occupation, location, experience, credentials, and the requirements of individual positions. The report dated 2026-12-01 records 63.33, compared with 58.84 in the report dated 2026-11-29. The reported change is +4.49 points.",
+          "answer": "It assesses employment-related conditions within the model. Your opportunities depend on occupation, location, experience, credentials, and the requirements of individual positions. The report dated 2026-12-02 records 61.25, compared with 63.33 in the report dated 2026-12-01. The reported change is -2.08 points.",
           "source_ids": []
         },
         {
