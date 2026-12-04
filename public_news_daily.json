@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-03",
-  "generated_at": "2026-12-03T15:59:28.222460+00:00",
+  "as_of": "2026-12-04",
+  "generated_at": "2026-12-04T21:34:26.841232+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -10,20 +10,21 @@
       "key": "benefits",
       "name": "Benefits",
       "story_ids": [
+        "f658ed11e3e0b0e29aa1",
         "215a57b87f7b779fcbd8"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, dependents and benefits-navigation teams",
       "domain_context": "Benefits navigation can connect eligible households with support across several services.",
       "planning_option": "Review unresolved applications and referral handoffs before promising payment or eligibility.",
-      "watch_next": "Benefits updates: Look for official VA rate-table revisions, effective dates and affected payment categories; a reference page alone does not announce a change."
+      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions. Benefits updates: Look for official VA rate-table revisions, effective dates and affected payment categories; a reference page alone does not announce a change."
     },
     {
       "key": "military_family_readiness",
       "name": "Military Family Readiness",
       "story_ids": [
-        "0fe53e943070c15ea6bc",
-        "e4eb2ebaa9aee4baedeb"
+        "1043b7c03f12806277ff",
+        "c68bbb10e592f34d5572"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -34,18 +35,20 @@
     {
       "key": "cost_of_living",
       "name": "Cost of Living",
-      "story_ids": [],
-      "coverage_status": "no_suitable_story",
+      "story_ids": [
+        "1b2a446f48d167d75ef8"
+      ],
+      "coverage_status": "selected_context",
       "audience": "Military and veteran households; assistance providers",
       "domain_context": "Benefit access, housing costs and household budgets may need a joint response.",
       "planning_option": "Review current assistance criteria and local capacity before directing households to financial support.",
-      "watch_next": "No source-backed follow-up can be specified from the material available for this domain."
+      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
     },
     {
       "key": "housing_stability",
       "name": "Housing Stability",
       "story_ids": [
-        "3855a3ce5e911b062485"
+        "01ccf7986edce6b585cf"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans facing housing instability; housing and community partners",
@@ -57,7 +60,7 @@
       "key": "healthcare_system",
       "name": "Healthcare System",
       "story_ids": [
-        "9081914d7adce30193bc"
+        "ff837258266ff9158c05"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
@@ -68,17 +71,27 @@
     {
       "key": "employment",
       "name": "Employment",
-      "story_ids": [
-        "0fe53e943070c15ea6bc"
-      ],
-      "coverage_status": "selected_context",
+      "story_ids": [],
+      "coverage_status": "no_suitable_story",
       "audience": "Veterans, military spouses, employers and workforce partners",
       "domain_context": "Career mobility can connect workforce policy, employers and military-family support.",
       "planning_option": "Check licensing and credential-transfer requirements in the relevant state before advising a career move.",
-      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
+      "watch_next": "No source-backed follow-up can be specified from the material available for this domain."
     }
   ],
   "stories": [
+    {
+      "id": "f658ed11e3e0b0e29aa1",
+      "title": "Congress: Don’t bury cuts to veterans’ benefits in a must-pass bill",
+      "source_host": "www.militarytimes.com",
+      "source_url": "https://www.militarytimes.com/opinion/2026/12/04/congress-dont-bury-cuts-to-veterans-benefits-in-a-must-pass-bill",
+      "source_published_at": "2026-12-04",
+      "content_label": "Published on report date",
+      "excerpt": "Inserting the Take Care of America's Veterans Act into a must-pass bill would \"circumvent accountability on one of the most consequential veterans policy decisions in ...",
+      "domains": [
+        "benefits"
+      ]
+    },
     {
       "id": "215a57b87f7b779fcbd8",
       "title": "Current Veterans disability compensation rates",
@@ -92,50 +105,61 @@
       ]
     },
     {
-      "id": "0fe53e943070c15ea6bc",
-      "title": "Can Military Spouses Get Unemployment After a PCS?",
-      "source_host": "www.military.com",
-      "source_url": "https://www.military.com/can-military-spouses-get-unemployment-after-a-pcs-a-state-by-state-look",
-      "source_published_at": "2026-11-30",
-      "content_label": "Recent source context",
-      "excerpt": "Leaving a job for PCS orders? Learn which states offer military spouse unemployment, where to file, and what to do if you’re denied",
-      "domains": [
-        "military_family_readiness",
-        "employment"
-      ]
-    },
-    {
-      "id": "e4eb2ebaa9aee4baedeb",
-      "title": "100 military bases to distribute free Christmas ‘Trees for Troops’",
+      "id": "1043b7c03f12806277ff",
+      "title": "Modern service, practical solutions: keeping military divorce flexible and predictable",
       "source_host": "militaryfamilies.com",
-      "source_url": "https://militaryfamilies.com/military-news/100-military-bases-to-distribute-free-christmas-trees-for-troops",
-      "source_published_at": "2026-11-30",
-      "content_label": "Recent source context",
-      "excerpt": "The program that distributes thousands of free Christmas trees annually to service members and their families will begin deliveries to military installations this week. The ...",
+      "source_url": "https://militaryfamilies.com/military-spouses/modern-service-practical-solutions-keeping-military-divorce-flexible-and-predictable",
+      "source_published_at": "2026-12-04",
+      "content_label": "Published on report date",
+      "excerpt": "An overlooked and underappreciated reality for military families: divorce. For service members and their spouses, marital dissolution introduces practical and jurisdictional hurdles rarely encountered in ...",
       "domains": [
         "military_family_readiness"
       ]
     },
     {
-      "id": "3855a3ce5e911b062485",
-      "title": "HUD-VASH - VA Homeless Programs",
+      "id": "c68bbb10e592f34d5572",
+      "title": "and first reported by Stars and Stripes",
+      "source_host": "www.stripes.com",
+      "source_url": "https://www.stripes.com/theaters/us/2026-12-01/military-hospital-safety-report-23630947.html",
+      "source_published_at": "2026-12-03",
+      "content_label": "Recent source context",
+      "excerpt": ". ]]> Military families praise choice, flexibility in Tricare test option https://www.navytimes.com/pay-benefits/military-benefits/health-care-benefits/2026/12/03/military-families-praise-choice-flexibility-in-tricare-test-option/ Thu, 03 Dec 2026 18:36:46 +0000",
+      "domains": [
+        "military_family_readiness"
+      ]
+    },
+    {
+      "id": "1b2a446f48d167d75ef8",
+      "title": "New documents show the full costs of VA’s electronic health record contract",
+      "source_host": "federalnewsnetwork.com",
+      "source_url": "https://federalnewsnetwork.com/federal-newscast/2026/12/new-documents-show-the-full-costs-of-vas-electronic-health-record-contract",
+      "source_published_at": "2026-12-04",
+      "content_label": "Published on report date",
+      "excerpt": "The release comes after VA’s EHRM Program Manager Paul Lawrence and Oracle CEO Mike Sicilia testified before the House Veterans Affairs Committee in November.",
+      "domains": [
+        "cost_of_living"
+      ]
+    },
+    {
+      "id": "01ccf7986edce6b585cf",
+      "title": "VA Homeless Programs website",
       "source_host": "department.va.gov",
-      "source_url": "https://department.va.gov/homeless/hud-vash",
-      "source_published_at": "2026-04-02",
+      "source_url": "https://department.va.gov/homeless",
+      "source_published_at": "",
       "content_label": "Background / reference",
-      "excerpt": "The Housing and Urban Development-VA Supportive Housing (HUD-VASH) program offers veteran housing assistance through a VA housing voucher program that pairs HUD rental support with ...",
+      "excerpt": "to learn about housing initiatives and other programs for Veterans exiting homelessness. Get involved with housing homeless Veterans . ]]> https://news.va.gov/151454/faith-leaders-veteran-experiencing-homelessness/feed/ 0 VA Research Wrap ...",
       "domains": [
         "housing_stability"
       ]
     },
     {
-      "id": "9081914d7adce30193bc",
-      "title": "Majority of listings in Tricare provider directories are inaccurate, watchdog finds",
-      "source_host": "www.marinecorpstimes.com",
-      "source_url": "https://www.marinecorpstimes.com/news/your-marine-corps/2026/11/30/majority-of-listings-in-tricare-provider-directories-are-inaccurate-watchdog-finds",
-      "source_published_at": "2026-11-30",
+      "id": "ff837258266ff9158c05",
+      "title": "Exclusive: More Than 381,000 Veterans Enrolled in VA Healthcare in 2026",
+      "source_host": "www.military.com",
+      "source_url": "https://www.military.com/exclusive-more-than-381000-veterans-enrolled-in-va-healthcare-in-2026",
+      "source_published_at": "2026-12-03",
       "content_label": "Recent source context",
-      "excerpt": "A review of Tricare’s network provider directories found that up to 75% of listings have inaccuracies, a problem that could slow down military personnel and ...",
+      "excerpt": "More than 381,000 veterans enrolled in VA healthcare in fiscal 2026 as the department expanded facilities, appointments and nationwide outreach.",
       "domains": [
         "healthcare_system"
       ]
