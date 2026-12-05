@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-04",
-  "generated_at": "2026-12-04T21:34:26.841232+00:00",
+  "as_of": "2026-12-05",
+  "generated_at": "2026-12-05T21:24:01.037428+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -24,7 +24,7 @@
       "name": "Military Family Readiness",
       "story_ids": [
         "1043b7c03f12806277ff",
-        "c68bbb10e592f34d5572"
+        "30ba6655febdbda54de3"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -36,7 +36,8 @@
       "key": "cost_of_living",
       "name": "Cost of Living",
       "story_ids": [
-        "1b2a446f48d167d75ef8"
+        "1b2a446f48d167d75ef8",
+        "4610c52535189d32161c"
       ],
       "coverage_status": "selected_context",
       "audience": "Military and veteran households; assistance providers",
@@ -48,7 +49,7 @@
       "key": "housing_stability",
       "name": "Housing Stability",
       "story_ids": [
-        "01ccf7986edce6b585cf"
+        "3855a3ce5e911b062485"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans facing housing instability; housing and community partners",
@@ -60,13 +61,14 @@
       "key": "healthcare_system",
       "name": "Healthcare System",
       "story_ids": [
-        "ff837258266ff9158c05"
+        "ff90376a4bbeee0a678b",
+        "d9cc018922b3d986f852"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
       "domain_context": "Care access should be considered alongside housing continuity and family support.",
-      "planning_option": "Check care-navigation handoffs and current service availability with the provider before changing referrals.",
-      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
+      "planning_option": "If considering the source for care referrals, confirm eligibility, coverage, location and current availability with the provider first.",
+      "watch_next": "Care delivery: Look for participating providers, insurance coverage, referral procedures and local appointment availability. The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
     },
     {
       "key": "employment",
@@ -86,7 +88,7 @@
       "source_host": "www.militarytimes.com",
       "source_url": "https://www.militarytimes.com/opinion/2026/12/04/congress-dont-bury-cuts-to-veterans-benefits-in-a-must-pass-bill",
       "source_published_at": "2026-12-04",
-      "content_label": "Published on report date",
+      "content_label": "Recent source context",
       "excerpt": "Inserting the Take Care of America's Veterans Act into a must-pass bill would \"circumvent accountability on one of the most consequential veterans policy decisions in ...",
       "domains": [
         "benefits"
@@ -110,20 +112,20 @@
       "source_host": "militaryfamilies.com",
       "source_url": "https://militaryfamilies.com/military-spouses/modern-service-practical-solutions-keeping-military-divorce-flexible-and-predictable",
       "source_published_at": "2026-12-04",
-      "content_label": "Published on report date",
+      "content_label": "Recent source context",
       "excerpt": "An overlooked and underappreciated reality for military families: divorce. For service members and their spouses, marital dissolution introduces practical and jurisdictional hurdles rarely encountered in ...",
       "domains": [
         "military_family_readiness"
       ]
     },
     {
-      "id": "c68bbb10e592f34d5572",
-      "title": "and first reported by Stars and Stripes",
-      "source_host": "www.stripes.com",
-      "source_url": "https://www.stripes.com/theaters/us/2026-12-01/military-hospital-safety-report-23630947.html",
-      "source_published_at": "2026-12-03",
+      "id": "30ba6655febdbda54de3",
+      "title": "Emily Keith Joins Blue Star Families as Vice President of Strategic Events & Stakeholder Engagement",
+      "source_host": "bluestarfam.org",
+      "source_url": "https://bluestarfam.org/news/press/emily-keith-joins-blue-star-families-as-vice-president-of-strategic-events-stakeholder-engagement",
+      "source_published_at": "2026-11-21",
       "content_label": "Recent source context",
-      "excerpt": ". ]]> Military families praise choice, flexibility in Tricare test option https://www.navytimes.com/pay-benefits/military-benefits/health-care-benefits/2026/12/03/military-families-praise-choice-flexibility-in-tricare-test-option/ Thu, 03 Dec 2026 18:36:46 +0000",
+      "excerpt": "Washington, D.C. — Blue Star Families (BSF), the nation’s largest nonprofit dedicated to providing support to military and veteran families, announces that Emily Keith joins ...",
       "domains": [
         "military_family_readiness"
       ]
@@ -134,32 +136,56 @@
       "source_host": "federalnewsnetwork.com",
       "source_url": "https://federalnewsnetwork.com/federal-newscast/2026/12/new-documents-show-the-full-costs-of-vas-electronic-health-record-contract",
       "source_published_at": "2026-12-04",
-      "content_label": "Published on report date",
+      "content_label": "Recent source context",
       "excerpt": "The release comes after VA’s EHRM Program Manager Paul Lawrence and Oracle CEO Mike Sicilia testified before the House Veterans Affairs Committee in November.",
       "domains": [
         "cost_of_living"
       ]
     },
     {
-      "id": "01ccf7986edce6b585cf",
-      "title": "VA Homeless Programs website",
+      "id": "4610c52535189d32161c",
+      "title": "About 1.3 Million Veterans Rely on SNAP, and Lost Work-Rule Exemptions Could Cut Food Aid for Some",
+      "source_host": "www.medicaldaily.com",
+      "source_url": "https://www.medicaldaily.com/veterans-snap-work-rules-food-aid-482041",
+      "source_published_at": "2026-12-04",
+      "content_label": "Recent source context",
+      "excerpt": "A 2025 law ended veterans' automatic exemption from SNAP work rules. Some may now need to document work, training or volunteering to keep receiving food ...",
+      "domains": [
+        "cost_of_living"
+      ]
+    },
+    {
+      "id": "3855a3ce5e911b062485",
+      "title": "HUD-VASH - VA Homeless Programs",
       "source_host": "department.va.gov",
-      "source_url": "https://department.va.gov/homeless",
-      "source_published_at": "",
+      "source_url": "https://department.va.gov/homeless/hud-vash",
+      "source_published_at": "2026-04-02",
       "content_label": "Background / reference",
-      "excerpt": "to learn about housing initiatives and other programs for Veterans exiting homelessness. Get involved with housing homeless Veterans . ]]> https://news.va.gov/151454/faith-leaders-veteran-experiencing-homelessness/feed/ 0 VA Research Wrap ...",
+      "excerpt": "The Housing and Urban Development-VA Supportive Housing (HUD-VASH) program offers veteran housing assistance through a VA housing voucher program that pairs HUD rental support with ...",
       "domains": [
         "housing_stability"
       ]
     },
     {
-      "id": "ff837258266ff9158c05",
-      "title": "Exclusive: More Than 381,000 Veterans Enrolled in VA Healthcare in 2026",
-      "source_host": "www.military.com",
-      "source_url": "https://www.military.com/exclusive-more-than-381000-veterans-enrolled-in-va-healthcare-in-2026",
-      "source_published_at": "2026-12-03",
+      "id": "ff90376a4bbeee0a678b",
+      "title": "Why Won't VA Recognize Medical Cannabis's Role In Treating Veterans' Mental Health? (Op-Ed) - Marijuana Moment",
+      "source_host": "www.marijuanamoment.net",
+      "source_url": "https://www.marijuanamoment.net/why-wont-va-recognize-medical-cannabiss-role-in-treating-veterans-mental-health-op-ed",
+      "source_published_at": "2026-12-04",
       "content_label": "Recent source context",
-      "excerpt": "More than 381,000 veterans enrolled in VA healthcare in fiscal 2026 as the department expanded facilities, appointments and nationwide outreach.",
+      "excerpt": "“VA risks developing an increasingly sophisticated picture of cannabis-related problems without an equally sophisticated understanding of why veterans use cannabis.” By Sam Sussman, Veterans Action ...",
+      "domains": [
+        "healthcare_system"
+      ]
+    },
+    {
+      "id": "d9cc018922b3d986f852",
+      "title": "VA Research Wrap Up: New findings on blast exposure, prostheses and suicide risk",
+      "source_host": "news.va.gov",
+      "source_url": "https://news.va.gov/151370/va-research-blast-exposure-prostheses-suicide",
+      "source_published_at": "2026-12-04",
+      "content_label": "Recent source context",
+      "excerpt": "VA Research highlights new findings on the effects of blast exposure, bone-anchored prostheses and suicide risk and VA healthcare.",
       "domains": [
         "healthcare_system"
       ]
