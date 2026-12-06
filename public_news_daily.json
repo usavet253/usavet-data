@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-05",
-  "generated_at": "2026-12-05T21:24:01.037428+00:00",
+  "as_of": "2026-12-06",
+  "generated_at": "2026-12-06T21:24:30.255082+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -24,7 +24,7 @@
       "name": "Military Family Readiness",
       "story_ids": [
         "1043b7c03f12806277ff",
-        "30ba6655febdbda54de3"
+        "b9ca84c6a1855892d443"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -62,7 +62,7 @@
       "name": "Healthcare System",
       "story_ids": [
         "ff90376a4bbeee0a678b",
-        "d9cc018922b3d986f852"
+        "3e48b5a43ef70729fbc1"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
@@ -119,13 +119,13 @@
       ]
     },
     {
-      "id": "30ba6655febdbda54de3",
-      "title": "Emily Keith Joins Blue Star Families as Vice President of Strategic Events & Stakeholder Engagement",
-      "source_host": "bluestarfam.org",
-      "source_url": "https://bluestarfam.org/news/press/emily-keith-joins-blue-star-families-as-vice-president-of-strategic-events-stakeholder-engagement",
-      "source_published_at": "2026-11-21",
+      "id": "b9ca84c6a1855892d443",
+      "title": "Pentagon Celebrates Second Annual Christmas Tree Lighting Ceremony",
+      "source_host": "www.war.gov",
+      "source_url": "https://www.war.gov/News/News-Stories/Article/Article/4663350/pentagon-celebrates-second-annual-christmas-tree-lighting-ceremony",
+      "source_published_at": "2026-12-03",
       "content_label": "Recent source context",
-      "excerpt": "Washington, D.C. — Blue Star Families (BSF), the nation’s largest nonprofit dedicated to providing support to military and veteran families, announces that Emily Keith joins ...",
+      "excerpt": "Secretary of War Pete Hegseth and his family illuminated the Pentagon Christmas tree and, along with hundreds gathered in the Pentagon courtyard, welcomed Santa Claus ...",
       "domains": [
         "military_family_readiness"
       ]
@@ -179,13 +179,13 @@
       ]
     },
     {
-      "id": "d9cc018922b3d986f852",
-      "title": "VA Research Wrap Up: New findings on blast exposure, prostheses and suicide risk",
+      "id": "3e48b5a43ef70729fbc1",
+      "title": "From referral to appointment in just three days",
       "source_host": "news.va.gov",
-      "source_url": "https://news.va.gov/151370/va-research-blast-exposure-prostheses-suicide",
-      "source_published_at": "2026-12-04",
-      "content_label": "Recent source context",
-      "excerpt": "VA Research highlights new findings on the effects of blast exposure, bone-anchored prostheses and suicide risk and VA healthcare.",
+      "source_url": "https://news.va.gov/151471/from-referral-to-appointment-in-just-three-days",
+      "source_published_at": "2026-12-06",
+      "content_label": "Published on report date",
+      "excerpt": "A Veteran shares how Enterprise Patient Scheduling (EPS) helped secure a behavioral health appointment within days.",
       "domains": [
         "healthcare_system"
       ]
