@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-06",
-  "generated_at": "2026-12-06T21:24:30.255082+00:00",
+  "as_of": "2026-12-08",
+  "generated_at": "2026-12-08T03:04:27.926369+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -10,21 +10,20 @@
       "key": "benefits",
       "name": "Benefits",
       "story_ids": [
-        "f658ed11e3e0b0e29aa1",
         "215a57b87f7b779fcbd8"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, dependents and benefits-navigation teams",
       "domain_context": "Benefits navigation can connect eligible households with support across several services.",
       "planning_option": "Review unresolved applications and referral handoffs before promising payment or eligibility.",
-      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions. Benefits updates: Look for official VA rate-table revisions, effective dates and affected payment categories; a reference page alone does not announce a change."
+      "watch_next": "Benefits updates: Look for official VA rate-table revisions, effective dates and affected payment categories; a reference page alone does not announce a change."
     },
     {
       "key": "military_family_readiness",
       "name": "Military Family Readiness",
       "story_ids": [
-        "1043b7c03f12806277ff",
-        "b9ca84c6a1855892d443"
+        "031b3503b68e5b948ff4",
+        "1043b7c03f12806277ff"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -36,8 +35,7 @@
       "key": "cost_of_living",
       "name": "Cost of Living",
       "story_ids": [
-        "1b2a446f48d167d75ef8",
-        "4610c52535189d32161c"
+        "1b2a446f48d167d75ef8"
       ],
       "coverage_status": "selected_context",
       "audience": "Military and veteran households; assistance providers",
@@ -49,20 +47,20 @@
       "key": "housing_stability",
       "name": "Housing Stability",
       "story_ids": [
-        "3855a3ce5e911b062485"
+        "b27001901a7e56a4ce6c"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans facing housing instability; housing and community partners",
       "domain_context": "Housing support can connect rental assistance with care and case management.",
       "planning_option": "Confirm local housing referral routes, eligibility and available capacity with the responsible provider.",
-      "watch_next": "Housing access: Look for current eligibility, referral contacts, capacity and application instructions in the linked program information."
+      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
     },
     {
       "key": "healthcare_system",
       "name": "Healthcare System",
       "story_ids": [
         "ff90376a4bbeee0a678b",
-        "3e48b5a43ef70729fbc1"
+        "6d7f804fe5264923cf6c"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
@@ -73,27 +71,17 @@
     {
       "key": "employment",
       "name": "Employment",
-      "story_ids": [],
-      "coverage_status": "no_suitable_story",
+      "story_ids": [
+        "031b3503b68e5b948ff4"
+      ],
+      "coverage_status": "selected_context",
       "audience": "Veterans, military spouses, employers and workforce partners",
       "domain_context": "Career mobility can connect workforce policy, employers and military-family support.",
       "planning_option": "Check licensing and credential-transfer requirements in the relevant state before advising a career move.",
-      "watch_next": "No source-backed follow-up can be specified from the material available for this domain."
+      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
     }
   ],
   "stories": [
-    {
-      "id": "f658ed11e3e0b0e29aa1",
-      "title": "Congress: Don’t bury cuts to veterans’ benefits in a must-pass bill",
-      "source_host": "www.militarytimes.com",
-      "source_url": "https://www.militarytimes.com/opinion/2026/12/04/congress-dont-bury-cuts-to-veterans-benefits-in-a-must-pass-bill",
-      "source_published_at": "2026-12-04",
-      "content_label": "Recent source context",
-      "excerpt": "Inserting the Take Care of America's Veterans Act into a must-pass bill would \"circumvent accountability on one of the most consequential veterans policy decisions in ...",
-      "domains": [
-        "benefits"
-      ]
-    },
     {
       "id": "215a57b87f7b779fcbd8",
       "title": "Current Veterans disability compensation rates",
@@ -107,6 +95,19 @@
       ]
     },
     {
+      "id": "031b3503b68e5b948ff4",
+      "title": "How an NMFA Scholarship Is Helping Mesha Jackson Turn Passion into Purpose",
+      "source_host": "www.militaryfamily.org",
+      "source_url": "https://www.militaryfamily.org/how-an-nmfa-scholarship-is-helping-mesha-jackson-turn-passion-into-purpose",
+      "source_published_at": "2026-12-05",
+      "content_label": "Recent source context",
+      "excerpt": "Meet Mesha Jackson, a military spouse, educator, and nonprofit founder whose NMFA scholarship is helping her build a portable career and empower children.",
+      "domains": [
+        "military_family_readiness",
+        "employment"
+      ]
+    },
+    {
       "id": "1043b7c03f12806277ff",
       "title": "Modern service, practical solutions: keeping military divorce flexible and predictable",
       "source_host": "militaryfamilies.com",
@@ -114,18 +115,6 @@
       "source_published_at": "2026-12-04",
       "content_label": "Recent source context",
       "excerpt": "An overlooked and underappreciated reality for military families: divorce. For service members and their spouses, marital dissolution introduces practical and jurisdictional hurdles rarely encountered in ...",
-      "domains": [
-        "military_family_readiness"
-      ]
-    },
-    {
-      "id": "b9ca84c6a1855892d443",
-      "title": "Pentagon Celebrates Second Annual Christmas Tree Lighting Ceremony",
-      "source_host": "www.war.gov",
-      "source_url": "https://www.war.gov/News/News-Stories/Article/Article/4663350/pentagon-celebrates-second-annual-christmas-tree-lighting-ceremony",
-      "source_published_at": "2026-12-03",
-      "content_label": "Recent source context",
-      "excerpt": "Secretary of War Pete Hegseth and his family illuminated the Pentagon Christmas tree and, along with hundreds gathered in the Pentagon courtyard, welcomed Santa Claus ...",
       "domains": [
         "military_family_readiness"
       ]
@@ -143,25 +132,13 @@
       ]
     },
     {
-      "id": "4610c52535189d32161c",
-      "title": "About 1.3 Million Veterans Rely on SNAP, and Lost Work-Rule Exemptions Could Cut Food Aid for Some",
-      "source_host": "www.medicaldaily.com",
-      "source_url": "https://www.medicaldaily.com/veterans-snap-work-rules-food-aid-482041",
-      "source_published_at": "2026-12-04",
+      "id": "b27001901a7e56a4ce6c",
+      "title": "Long Island cops use new donation boxes to help homeless veterans",
+      "source_host": "nypost.com",
+      "source_url": "https://nypost.com/2026/12/06/us-news/long-island-cops-use-new-donation-boxes-to-help-homeless-veterans",
+      "source_published_at": "2026-12-06",
       "content_label": "Recent source context",
-      "excerpt": "A 2025 law ended veterans' automatic exemption from SNAP work rules. Some may now need to document work, training or volunteering to keep receiving food ...",
-      "domains": [
-        "cost_of_living"
-      ]
-    },
-    {
-      "id": "3855a3ce5e911b062485",
-      "title": "HUD-VASH - VA Homeless Programs",
-      "source_host": "department.va.gov",
-      "source_url": "https://department.va.gov/homeless/hud-vash",
-      "source_published_at": "2026-04-02",
-      "content_label": "Background / reference",
-      "excerpt": "The Housing and Urban Development-VA Supportive Housing (HUD-VASH) program offers veteran housing assistance through a VA housing voucher program that pairs HUD rental support with ...",
+      "excerpt": "Suffolk County police will set up donation bins inside every precinct for collections to help homeless veterans for the holidays — amid a 13% in ...",
       "domains": [
         "housing_stability"
       ]
@@ -179,13 +156,13 @@
       ]
     },
     {
-      "id": "3e48b5a43ef70729fbc1",
-      "title": "From referral to appointment in just three days",
-      "source_host": "news.va.gov",
-      "source_url": "https://news.va.gov/151471/from-referral-to-appointment-in-just-three-days",
-      "source_published_at": "2026-12-06",
-      "content_label": "Published on report date",
-      "excerpt": "A Veteran shares how Enterprise Patient Scheduling (EPS) helped secure a behavioral health appointment within days.",
+      "id": "6d7f804fe5264923cf6c",
+      "title": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
+      "source_host": "www.propublica.org",
+      "source_url": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact",
+      "source_published_at": "2026-12-04",
+      "content_label": "Recent source context",
+      "excerpt": "In two letters, Senate and House Democrats wrote to Veterans Affairs Secretary Doug Collins, demanding that the agency address the staff shortages that, as ProPublica ...",
       "domains": [
         "healthcare_system"
       ]
