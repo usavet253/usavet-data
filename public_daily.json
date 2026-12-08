@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-06",
-  "generated_at": "2026-12-06T21:20:51Z",
-  "overall_score": 45.35,
-  "score": 45.35,
+  "as_of": "2026-12-08",
+  "generated_at": "2026-12-08T03:01:24Z",
+  "overall_score": 45.99,
+  "score": 45.99,
   "status_band": "Elevated Pressure",
   "band": "Elevated Pressure",
-  "trend": "declining",
+  "trend": "improving",
   "pressure_label": "Elevated Pressure",
   "source_quality": "High Confidence / Intake Watch",
   "source_watch": {
@@ -18,54 +18,42 @@
   },
   "schema_version": "1.0.0",
   "index": {
-    "overall_score": 45.35,
+    "overall_score": 45.99,
     "band": "Elevated Pressure",
     "status_band": "Elevated Pressure",
-    "trend": "declining",
+    "trend": "improving",
     "pressure_label": "Elevated Pressure",
     "source_quality": "High Confidence / Intake Watch"
   },
-  "summary": "The national system is currently operating in the elevated pressure range with an official composite index reading of 45.35.",
+  "summary": "The national system is currently operating in the elevated pressure range with an official composite index reading of 45.99.",
   "notes": [
-    "Housing Stability score: 51.92",
-    "Employment score: 59.50",
-    "Military Family Readiness score: 38.07",
-    "Cost of Living score: 45.01",
-    "Healthcare System score: 48.69",
-    "Benefits score: 28.92"
+    "Housing Stability score: 43.13",
+    "Employment score: 58.29",
+    "Military Family Readiness score: 45.84",
+    "Cost of Living score: 43.23",
+    "Healthcare System score: 52.32",
+    "Benefits score: 33.13"
   ],
   "domains": {
-    "housing_stability": 51.92,
-    "employment": 59.5,
-    "military_family_readiness": 38.07,
-    "cost_of_living": 45.01,
-    "healthcare_system": 48.69,
-    "benefits": 28.92
+    "housing_stability": 43.13,
+    "employment": 58.29,
+    "military_family_readiness": 45.84,
+    "cost_of_living": 43.23,
+    "healthcare_system": 52.32,
+    "benefits": 33.13
   },
   "brief": {
-    "headline": "The national system is currently operating in the elevated pressure range with an official composite index reading of 45.35.",
+    "headline": "The national system is currently operating in the elevated pressure range with an official composite index reading of 45.99.",
     "notes": [
-      "Housing Stability score: 51.92",
-      "Employment score: 59.50",
-      "Military Family Readiness score: 38.07",
-      "Cost of Living score: 45.01",
-      "Healthcare System score: 48.69",
-      "Benefits score: 28.92"
+      "Housing Stability score: 43.13",
+      "Employment score: 58.29",
+      "Military Family Readiness score: 45.84",
+      "Cost of Living score: 43.23",
+      "Healthcare System score: 52.32",
+      "Benefits score: 33.13"
     ]
   },
   "history": [
-    {
-      "time": "2026-06-07T15:02:37Z",
-      "as_of": "2026-06-07",
-      "overall_score": 49.27,
-      "trend": "declining",
-      "housing_stability": 56.02,
-      "cost_of_living": 44.97,
-      "employment": 66.84,
-      "benefits": 37.67,
-      "healthcare_system": 57.2,
-      "military_family_readiness": 32.89
-    },
     {
       "time": "2026-06-08T16:53:57Z",
       "as_of": "2026-06-08",
@@ -2213,6 +2201,18 @@
       "benefits": 28.92,
       "healthcare_system": 48.69,
       "military_family_readiness": 38.07
+    },
+    {
+      "time": "2026-12-08T03:01:24Z",
+      "as_of": "2026-12-08",
+      "overall_score": 45.99,
+      "trend": "improving",
+      "housing_stability": 43.13,
+      "cost_of_living": 43.23,
+      "employment": 58.29,
+      "benefits": 33.13,
+      "healthcare_system": 52.32,
+      "military_family_readiness": 45.84
     }
   ]
 }
