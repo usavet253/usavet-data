@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-08",
-  "generated_at": "2026-12-08T03:04:27.926369+00:00",
+  "as_of": "2026-12-09",
+  "generated_at": "2026-12-09T00:13:15.743679+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -23,7 +23,7 @@
       "name": "Military Family Readiness",
       "story_ids": [
         "031b3503b68e5b948ff4",
-        "1043b7c03f12806277ff"
+        "a01b8fd407d777cfe5bf"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -34,14 +34,12 @@
     {
       "key": "cost_of_living",
       "name": "Cost of Living",
-      "story_ids": [
-        "1b2a446f48d167d75ef8"
-      ],
-      "coverage_status": "selected_context",
+      "story_ids": [],
+      "coverage_status": "no_suitable_story",
       "audience": "Military and veteran households; assistance providers",
       "domain_context": "Benefit access, housing costs and household budgets may need a joint response.",
       "planning_option": "Review current assistance criteria and local capacity before directing households to financial support.",
-      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
+      "watch_next": "No source-backed follow-up can be specified from the material available for this domain."
     },
     {
       "key": "housing_stability",
@@ -58,15 +56,12 @@
     {
       "key": "healthcare_system",
       "name": "Healthcare System",
-      "story_ids": [
-        "ff90376a4bbeee0a678b",
-        "6d7f804fe5264923cf6c"
-      ],
-      "coverage_status": "selected_context",
+      "story_ids": [],
+      "coverage_status": "no_suitable_story",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
       "domain_context": "Care access should be considered alongside housing continuity and family support.",
-      "planning_option": "If considering the source for care referrals, confirm eligibility, coverage, location and current availability with the provider first.",
-      "watch_next": "Care delivery: Look for participating providers, insurance coverage, referral procedures and local appointment availability. The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
+      "planning_option": "Check care-navigation handoffs and current service availability with the provider before changing referrals.",
+      "watch_next": "No source-backed follow-up can be specified from the material available for this domain."
     },
     {
       "key": "employment",
@@ -108,27 +103,15 @@
       ]
     },
     {
-      "id": "1043b7c03f12806277ff",
-      "title": "Modern service, practical solutions: keeping military divorce flexible and predictable",
-      "source_host": "militaryfamilies.com",
-      "source_url": "https://militaryfamilies.com/military-spouses/modern-service-practical-solutions-keeping-military-divorce-flexible-and-predictable",
-      "source_published_at": "2026-12-04",
+      "id": "a01b8fd407d777cfe5bf",
+      "title": "Blue Star Families Celebrates $1 Million Milestone Supporting Thousands of Military-Connected Families",
+      "source_host": "bluestarfam.org",
+      "source_url": "https://bluestarfam.org/news/press/blue-star-families-celebrates-1-million-milestone-supporting-thousands-of-military-connected-families",
+      "source_published_at": "2026-12-08",
       "content_label": "Recent source context",
-      "excerpt": "An overlooked and underappreciated reality for military families: divorce. For service members and their spouses, marital dissolution introduces practical and jurisdictional hurdles rarely encountered in ...",
+      "excerpt": "FOR IMMEDIATE RELEASE December 8, 2026 Milestone deepens long-standing work with J.P. Morgan to strengthen military and veteran families nationwide WASHINGTON — Blue Star Families, ...",
       "domains": [
         "military_family_readiness"
-      ]
-    },
-    {
-      "id": "1b2a446f48d167d75ef8",
-      "title": "New documents show the full costs of VA’s electronic health record contract",
-      "source_host": "federalnewsnetwork.com",
-      "source_url": "https://federalnewsnetwork.com/federal-newscast/2026/12/new-documents-show-the-full-costs-of-vas-electronic-health-record-contract",
-      "source_published_at": "2026-12-04",
-      "content_label": "Recent source context",
-      "excerpt": "The release comes after VA’s EHRM Program Manager Paul Lawrence and Oracle CEO Mike Sicilia testified before the House Veterans Affairs Committee in November.",
-      "domains": [
-        "cost_of_living"
       ]
     },
     {
@@ -141,30 +124,6 @@
       "excerpt": "Suffolk County police will set up donation bins inside every precinct for collections to help homeless veterans for the holidays — amid a 13% in ...",
       "domains": [
         "housing_stability"
-      ]
-    },
-    {
-      "id": "ff90376a4bbeee0a678b",
-      "title": "Why Won't VA Recognize Medical Cannabis's Role In Treating Veterans' Mental Health? (Op-Ed) - Marijuana Moment",
-      "source_host": "www.marijuanamoment.net",
-      "source_url": "https://www.marijuanamoment.net/why-wont-va-recognize-medical-cannabiss-role-in-treating-veterans-mental-health-op-ed",
-      "source_published_at": "2026-12-04",
-      "content_label": "Recent source context",
-      "excerpt": "“VA risks developing an increasingly sophisticated picture of cannabis-related problems without an equally sophisticated understanding of why veterans use cannabis.” By Sam Sussman, Veterans Action ...",
-      "domains": [
-        "healthcare_system"
-      ]
-    },
-    {
-      "id": "6d7f804fe5264923cf6c",
-      "title": "Citing ProPublica, Democratic Lawmakers Demand Answers From VA Secretary on Dire Staff Shortages, Diminished Care",
-      "source_host": "www.propublica.org",
-      "source_url": "https://www.propublica.org/article/east-orange-new-jersey-staff-shortages-veterans-care-impact",
-      "source_published_at": "2026-12-04",
-      "content_label": "Recent source context",
-      "excerpt": "In two letters, Senate and House Democrats wrote to Veterans Affairs Secretary Doug Collins, demanding that the agency address the staff shortages that, as ProPublica ...",
-      "domains": [
-        "healthcare_system"
       ]
     }
   ]
