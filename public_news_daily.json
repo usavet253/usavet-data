@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-09",
-  "generated_at": "2026-12-09T00:13:15.743679+00:00",
+  "as_of": "2026-12-10",
+  "generated_at": "2026-12-10T04:18:45.287812+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -10,20 +10,21 @@
       "key": "benefits",
       "name": "Benefits",
       "story_ids": [
+        "4bbcb8d3d3dd0af38efd",
         "215a57b87f7b779fcbd8"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, dependents and benefits-navigation teams",
       "domain_context": "Benefits navigation can connect eligible households with support across several services.",
       "planning_option": "Review unresolved applications and referral handoffs before promising payment or eligibility.",
-      "watch_next": "Benefits updates: Look for official VA rate-table revisions, effective dates and affected payment categories; a reference page alone does not announce a change."
+      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions. Benefits updates: Look for official VA rate-table revisions, effective dates and affected payment categories; a reference page alone does not announce a change."
     },
     {
       "key": "military_family_readiness",
       "name": "Military Family Readiness",
       "story_ids": [
-        "031b3503b68e5b948ff4",
-        "a01b8fd407d777cfe5bf"
+        "e3788ea7cf9ad01d27e9",
+        "031b3503b68e5b948ff4"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -34,40 +35,45 @@
     {
       "key": "cost_of_living",
       "name": "Cost of Living",
-      "story_ids": [],
-      "coverage_status": "no_suitable_story",
+      "story_ids": [
+        "85fbc79ab48cbd7a6ef5",
+        "51665c65900caaf862cd"
+      ],
+      "coverage_status": "selected_context",
       "audience": "Military and veteran households; assistance providers",
       "domain_context": "Benefit access, housing costs and household budgets may need a joint response.",
       "planning_option": "Review current assistance criteria and local capacity before directing households to financial support.",
-      "watch_next": "No source-backed follow-up can be specified from the material available for this domain."
+      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
     },
     {
       "key": "housing_stability",
       "name": "Housing Stability",
       "story_ids": [
-        "b27001901a7e56a4ce6c"
+        "3855a3ce5e911b062485"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans facing housing instability; housing and community partners",
       "domain_context": "Housing support can connect rental assistance with care and case management.",
       "planning_option": "Confirm local housing referral routes, eligibility and available capacity with the responsible provider.",
-      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
+      "watch_next": "Housing access: Look for current eligibility, referral contacts, capacity and application instructions in the linked program information."
     },
     {
       "key": "healthcare_system",
       "name": "Healthcare System",
-      "story_ids": [],
-      "coverage_status": "no_suitable_story",
+      "story_ids": [
+        "e3788ea7cf9ad01d27e9"
+      ],
+      "coverage_status": "selected_context",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
       "domain_context": "Care access should be considered alongside housing continuity and family support.",
       "planning_option": "Check care-navigation handoffs and current service availability with the provider before changing referrals.",
-      "watch_next": "No source-backed follow-up can be specified from the material available for this domain."
+      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
     },
     {
       "key": "employment",
       "name": "Employment",
       "story_ids": [
-        "031b3503b68e5b948ff4"
+        "be45b07c9f72fc5aef45"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, military spouses, employers and workforce partners",
@@ -77,6 +83,18 @@
     }
   ],
   "stories": [
+    {
+      "id": "4bbcb8d3d3dd0af38efd",
+      "title": "Senators vie to advance veterans benefits bill before end of session",
+      "source_host": "www.armytimes.com",
+      "source_url": "https://www.armytimes.com/news/pentagon-congress/2026/12/09/senators-vie-to-advance-veterans-benefits-bill-before-end-of-session",
+      "source_published_at": "2026-12-09",
+      "content_label": "Recent source context",
+      "excerpt": "Sen. Jerry Moran altered his version of a sweeping veterans benefits bill Monday in an attempt to bolster support for the measure as Congress considers ...",
+      "domains": [
+        "benefits"
+      ]
+    },
     {
       "id": "215a57b87f7b779fcbd8",
       "title": "Current Veterans disability compensation rates",
@@ -90,6 +108,19 @@
       ]
     },
     {
+      "id": "e3788ea7cf9ad01d27e9",
+      "title": "Winter Edition 2026 State of the Military Family® Video Newsletter",
+      "source_host": "www.militaryfamily.org",
+      "source_url": "https://www.militaryfamily.org/winter-edition-2026-state-of-the-military-family-video-newsletter",
+      "source_published_at": "2026-12-09",
+      "content_label": "Recent source context",
+      "excerpt": "NMFA’s winter newsletter highlights government funding concerns, TRICARE access, military spouse employment, and advocacy priorities heading into 2027.",
+      "domains": [
+        "military_family_readiness",
+        "healthcare_system"
+      ]
+    },
+    {
       "id": "031b3503b68e5b948ff4",
       "title": "How an NMFA Scholarship Is Helping Mesha Jackson Turn Passion into Purpose",
       "source_host": "www.militaryfamily.org",
@@ -98,32 +129,55 @@
       "content_label": "Recent source context",
       "excerpt": "Meet Mesha Jackson, a military spouse, educator, and nonprofit founder whose NMFA scholarship is helping her build a portable career and empower children.",
       "domains": [
-        "military_family_readiness",
-        "employment"
-      ]
-    },
-    {
-      "id": "a01b8fd407d777cfe5bf",
-      "title": "Blue Star Families Celebrates $1 Million Milestone Supporting Thousands of Military-Connected Families",
-      "source_host": "bluestarfam.org",
-      "source_url": "https://bluestarfam.org/news/press/blue-star-families-celebrates-1-million-milestone-supporting-thousands-of-military-connected-families",
-      "source_published_at": "2026-12-08",
-      "content_label": "Recent source context",
-      "excerpt": "FOR IMMEDIATE RELEASE December 8, 2026 Milestone deepens long-standing work with J.P. Morgan to strengthen military and veteran families nationwide WASHINGTON — Blue Star Families, ...",
-      "domains": [
         "military_family_readiness"
       ]
     },
     {
-      "id": "b27001901a7e56a4ce6c",
-      "title": "Long Island cops use new donation boxes to help homeless veterans",
-      "source_host": "nypost.com",
-      "source_url": "https://nypost.com/2026/12/06/us-news/long-island-cops-use-new-donation-boxes-to-help-homeless-veterans",
-      "source_published_at": "2026-12-06",
+      "id": "85fbc79ab48cbd7a6ef5",
+      "title": "Congress moves to raise military and danger pay, increase force size",
+      "source_host": "www.militarytimes.com",
+      "source_url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/09/congress-moves-to-raise-military-and-danger-pay-increase-force-size",
+      "source_published_at": "2026-12-10",
+      "content_label": "Published on report date",
+      "excerpt": "The defense policy bills released Tuesday by the House and Senate promise a 6% pay raise for personnel in the pay grades E-1 to O-3 ...",
+      "domains": [
+        "cost_of_living"
+      ]
+    },
+    {
+      "id": "51665c65900caaf862cd",
+      "title": "GSA acquires VA’s remaining vehicle fleet in cost-saving measure",
+      "source_host": "federalnewsnetwork.com",
+      "source_url": "https://federalnewsnetwork.com/federal-newscast/2026/12/gsa-acquires-vas-remaining-vehicle-fleet-in-cost-saving-measure",
+      "source_published_at": "2026-12-09",
       "content_label": "Recent source context",
-      "excerpt": "Suffolk County police will set up donation bins inside every precinct for collections to help homeless veterans for the holidays — amid a 13% in ...",
+      "excerpt": "A GSA press release says that centralizing the fleet will lower costs for maintenance, replacement and fuel.",
+      "domains": [
+        "cost_of_living"
+      ]
+    },
+    {
+      "id": "3855a3ce5e911b062485",
+      "title": "HUD-VASH - VA Homeless Programs",
+      "source_host": "department.va.gov",
+      "source_url": "https://department.va.gov/homeless/hud-vash",
+      "source_published_at": "2026-04-02",
+      "content_label": "Background / reference",
+      "excerpt": "The Housing and Urban Development-VA Supportive Housing (HUD-VASH) program offers veteran housing assistance through a VA housing voucher program that pairs HUD rental support with ...",
       "domains": [
         "housing_stability"
+      ]
+    },
+    {
+      "id": "be45b07c9f72fc5aef45",
+      "title": "Expand employment opportunities for ex-servicemen: Rajnath to corporates",
+      "source_host": "timesofindia.indiatimes.com",
+      "source_url": "https://timesofindia.indiatimes.com/india/expand-employment-opportunities-for-ex-servicemen-rajnath-to-corporates/articleshow/136567972.cms",
+      "source_published_at": "2026-12-08",
+      "content_label": "Recent source context",
+      "excerpt": "Stressing the need to harness the experience and capabilities of defence veterans, defence minister Rajnath Singh on Monday urged corporate organisations to expand employment opportunities ...",
+      "domains": [
+        "employment"
       ]
     }
   ]
