@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-10",
-  "generated_at": "2026-12-10T04:18:45.287812+00:00",
+  "as_of": "2026-12-11",
+  "generated_at": "2026-12-11T06:42:21.610393+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -10,21 +10,20 @@
       "key": "benefits",
       "name": "Benefits",
       "story_ids": [
-        "4bbcb8d3d3dd0af38efd",
         "215a57b87f7b779fcbd8"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, dependents and benefits-navigation teams",
       "domain_context": "Benefits navigation can connect eligible households with support across several services.",
       "planning_option": "Review unresolved applications and referral handoffs before promising payment or eligibility.",
-      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions. Benefits updates: Look for official VA rate-table revisions, effective dates and affected payment categories; a reference page alone does not announce a change."
+      "watch_next": "Benefits updates: Look for official VA rate-table revisions, effective dates and affected payment categories; a reference page alone does not announce a change."
     },
     {
       "key": "military_family_readiness",
       "name": "Military Family Readiness",
       "story_ids": [
         "e3788ea7cf9ad01d27e9",
-        "031b3503b68e5b948ff4"
+        "a01b8fd407d777cfe5bf"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -61,7 +60,7 @@
       "key": "healthcare_system",
       "name": "Healthcare System",
       "story_ids": [
-        "e3788ea7cf9ad01d27e9"
+        "8188d0ed2c19c94dfa14"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
@@ -73,7 +72,7 @@
       "key": "employment",
       "name": "Employment",
       "story_ids": [
-        "be45b07c9f72fc5aef45"
+        "e3788ea7cf9ad01d27e9"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, military spouses, employers and workforce partners",
@@ -83,18 +82,6 @@
     }
   ],
   "stories": [
-    {
-      "id": "4bbcb8d3d3dd0af38efd",
-      "title": "Senators vie to advance veterans benefits bill before end of session",
-      "source_host": "www.armytimes.com",
-      "source_url": "https://www.armytimes.com/news/pentagon-congress/2026/12/09/senators-vie-to-advance-veterans-benefits-bill-before-end-of-session",
-      "source_published_at": "2026-12-09",
-      "content_label": "Recent source context",
-      "excerpt": "Sen. Jerry Moran altered his version of a sweeping veterans benefits bill Monday in an attempt to bolster support for the measure as Congress considers ...",
-      "domains": [
-        "benefits"
-      ]
-    },
     {
       "id": "215a57b87f7b779fcbd8",
       "title": "Current Veterans disability compensation rates",
@@ -117,17 +104,17 @@
       "excerpt": "NMFA’s winter newsletter highlights government funding concerns, TRICARE access, military spouse employment, and advocacy priorities heading into 2027.",
       "domains": [
         "military_family_readiness",
-        "healthcare_system"
+        "employment"
       ]
     },
     {
-      "id": "031b3503b68e5b948ff4",
-      "title": "How an NMFA Scholarship Is Helping Mesha Jackson Turn Passion into Purpose",
-      "source_host": "www.militaryfamily.org",
-      "source_url": "https://www.militaryfamily.org/how-an-nmfa-scholarship-is-helping-mesha-jackson-turn-passion-into-purpose",
-      "source_published_at": "2026-12-05",
+      "id": "a01b8fd407d777cfe5bf",
+      "title": "Blue Star Families Celebrates $1 Million Milestone Supporting Thousands of Military-Connected Families",
+      "source_host": "bluestarfam.org",
+      "source_url": "https://bluestarfam.org/news/press/blue-star-families-celebrates-1-million-milestone-supporting-thousands-of-military-connected-families",
+      "source_published_at": "2026-12-08",
       "content_label": "Recent source context",
-      "excerpt": "Meet Mesha Jackson, a military spouse, educator, and nonprofit founder whose NMFA scholarship is helping her build a portable career and empower children.",
+      "excerpt": "FOR IMMEDIATE RELEASE December 8, 2026 Milestone deepens long-standing work with J.P. Morgan to strengthen military and veteran families nationwide WASHINGTON — Blue Star Families, ...",
       "domains": [
         "military_family_readiness"
       ]
@@ -138,7 +125,7 @@
       "source_host": "www.militarytimes.com",
       "source_url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/09/congress-moves-to-raise-military-and-danger-pay-increase-force-size",
       "source_published_at": "2026-12-10",
-      "content_label": "Published on report date",
+      "content_label": "Recent source context",
       "excerpt": "The defense policy bills released Tuesday by the House and Senate promise a 6% pay raise for personnel in the pay grades E-1 to O-3 ...",
       "domains": [
         "cost_of_living"
@@ -169,15 +156,15 @@
       ]
     },
     {
-      "id": "be45b07c9f72fc5aef45",
-      "title": "Expand employment opportunities for ex-servicemen: Rajnath to corporates",
-      "source_host": "timesofindia.indiatimes.com",
-      "source_url": "https://timesofindia.indiatimes.com/india/expand-employment-opportunities-for-ex-servicemen-rajnath-to-corporates/articleshow/136567972.cms",
-      "source_published_at": "2026-12-08",
-      "content_label": "Recent source context",
-      "excerpt": "Stressing the need to harness the experience and capabilities of defence veterans, defence minister Rajnath Singh on Monday urged corporate organisations to expand employment opportunities ...",
+      "id": "8188d0ed2c19c94dfa14",
+      "title": "a direct impact",
+      "source_host": "bluestarfam.org",
+      "source_url": "https://bluestarfam.org/wp-content/uploads/2025/02/BSF_MFLS24_Comp_Report_Full.pdf",
+      "source_published_at": "",
+      "content_label": "Background / reference",
+      "excerpt": "on many service members’ decision to leave or stay in the military. Defense Health Agency officials told Task & Purpose the GAO’s findings “are helping ...",
       "domains": [
-        "employment"
+        "healthcare_system"
       ]
     }
   ]
