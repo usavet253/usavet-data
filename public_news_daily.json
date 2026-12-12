@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-11",
-  "generated_at": "2026-12-11T06:42:21.610393+00:00",
+  "as_of": "2026-12-12",
+  "generated_at": "2026-12-12T06:39:27.484608+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -10,13 +10,14 @@
       "key": "benefits",
       "name": "Benefits",
       "story_ids": [
-        "215a57b87f7b779fcbd8"
+        "f1bccfad8cd4be1a1fc6",
+        "a0edfca3383a806cee73"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, dependents and benefits-navigation teams",
       "domain_context": "Benefits navigation can connect eligible households with support across several services.",
       "planning_option": "Review unresolved applications and referral handoffs before promising payment or eligibility.",
-      "watch_next": "Benefits updates: Look for official VA rate-table revisions, effective dates and affected payment categories; a reference page alone does not announce a change."
+      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
     },
     {
       "key": "military_family_readiness",
@@ -35,7 +36,6 @@
       "key": "cost_of_living",
       "name": "Cost of Living",
       "story_ids": [
-        "85fbc79ab48cbd7a6ef5",
         "51665c65900caaf862cd"
       ],
       "coverage_status": "selected_context",
@@ -60,7 +60,7 @@
       "key": "healthcare_system",
       "name": "Healthcare System",
       "story_ids": [
-        "8188d0ed2c19c94dfa14"
+        "e3788ea7cf9ad01d27e9"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
@@ -83,13 +83,25 @@
   ],
   "stories": [
     {
-      "id": "215a57b87f7b779fcbd8",
-      "title": "Current Veterans disability compensation rates",
-      "source_host": "www.va.gov",
-      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates",
-      "source_published_at": "2026-12-02",
+      "id": "f1bccfad8cd4be1a1fc6",
+      "title": "Love Lives On Act",
+      "source_host": "www.militarytimes.com",
+      "source_url": "https://www.militarytimes.com/news/pentagon-congress/2023/05/25/rules-still-punish-military-widows-for-remarrying-by-slashing-benefits",
+      "source_published_at": "2026-12-11",
       "content_label": "Recent source context",
-      "excerpt": "Review 2027 Veterans disability compensation rates. Use our compensation benefits rate tables to find your monthly payment amount.",
+      "excerpt": "would allow eligible surviving spouses to keep those VA payments regardless of the age at which they remarry. The House passed it Nov. 11 as ...",
+      "domains": [
+        "benefits"
+      ]
+    },
+    {
+      "id": "a0edfca3383a806cee73",
+      "title": "Senate drops changes to VA disability ratings from veterans benefits bill",
+      "source_host": "www.militarytimes.com",
+      "source_url": "https://www.militarytimes.com/veterans/2026/12/11/senate-drops-changes-to-va-disability-ratings-from-veterans-benefits-bill",
+      "source_published_at": "2026-12-11",
+      "content_label": "Recent source context",
+      "excerpt": "Senators announced a bipartisan deal Friday to drop a section from the sweeping Take Care of America’s Veterans Act that had proposed changes to VA ...",
       "domains": [
         "benefits"
       ]
@@ -104,6 +116,7 @@
       "excerpt": "NMFA’s winter newsletter highlights government funding concerns, TRICARE access, military spouse employment, and advocacy priorities heading into 2027.",
       "domains": [
         "military_family_readiness",
+        "healthcare_system",
         "employment"
       ]
     },
@@ -117,18 +130,6 @@
       "excerpt": "FOR IMMEDIATE RELEASE December 8, 2026 Milestone deepens long-standing work with J.P. Morgan to strengthen military and veteran families nationwide WASHINGTON — Blue Star Families, ...",
       "domains": [
         "military_family_readiness"
-      ]
-    },
-    {
-      "id": "85fbc79ab48cbd7a6ef5",
-      "title": "Congress moves to raise military and danger pay, increase force size",
-      "source_host": "www.militarytimes.com",
-      "source_url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/09/congress-moves-to-raise-military-and-danger-pay-increase-force-size",
-      "source_published_at": "2026-12-10",
-      "content_label": "Recent source context",
-      "excerpt": "The defense policy bills released Tuesday by the House and Senate promise a 6% pay raise for personnel in the pay grades E-1 to O-3 ...",
-      "domains": [
-        "cost_of_living"
       ]
     },
     {
@@ -153,18 +154,6 @@
       "excerpt": "The Housing and Urban Development-VA Supportive Housing (HUD-VASH) program offers veteran housing assistance through a VA housing voucher program that pairs HUD rental support with ...",
       "domains": [
         "housing_stability"
-      ]
-    },
-    {
-      "id": "8188d0ed2c19c94dfa14",
-      "title": "a direct impact",
-      "source_host": "bluestarfam.org",
-      "source_url": "https://bluestarfam.org/wp-content/uploads/2025/02/BSF_MFLS24_Comp_Report_Full.pdf",
-      "source_published_at": "",
-      "content_label": "Background / reference",
-      "excerpt": "on many service members’ decision to leave or stay in the military. Defense Health Agency officials told Task & Purpose the GAO’s findings “are helping ...",
-      "domains": [
-        "healthcare_system"
       ]
     }
   ]
