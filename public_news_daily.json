@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-12",
-  "generated_at": "2026-12-12T06:39:27.484608+00:00",
+  "as_of": "2026-12-13",
+  "generated_at": "2026-12-13T05:18:33.466585+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -11,7 +11,7 @@
       "name": "Benefits",
       "story_ids": [
         "f1bccfad8cd4be1a1fc6",
-        "a0edfca3383a806cee73"
+        "6d030307df4bfb5bb055"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, dependents and benefits-navigation teams",
@@ -24,7 +24,7 @@
       "name": "Military Family Readiness",
       "story_ids": [
         "e3788ea7cf9ad01d27e9",
-        "a01b8fd407d777cfe5bf"
+        "3b35fb20c9260b24be1b"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -60,13 +60,13 @@
       "key": "healthcare_system",
       "name": "Healthcare System",
       "story_ids": [
-        "e3788ea7cf9ad01d27e9"
+        "8b77ef848d516f4e81ff"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
       "domain_context": "Care access should be considered alongside housing continuity and family support.",
-      "planning_option": "Check care-navigation handoffs and current service availability with the provider before changing referrals.",
-      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
+      "planning_option": "If considering the source for care referrals, confirm eligibility, coverage, location and current availability with the provider first.",
+      "watch_next": "Care delivery: Look for participating providers, insurance coverage, referral procedures and local appointment availability."
     },
     {
       "key": "employment",
@@ -95,13 +95,13 @@
       ]
     },
     {
-      "id": "a0edfca3383a806cee73",
-      "title": "Senate drops changes to VA disability ratings from veterans benefits bill",
-      "source_host": "www.militarytimes.com",
-      "source_url": "https://www.militarytimes.com/veterans/2026/12/11/senate-drops-changes-to-va-disability-ratings-from-veterans-benefits-bill",
-      "source_published_at": "2026-12-11",
+      "id": "6d030307df4bfb5bb055",
+      "title": "TCAVA Veterans Benefits Bill Passes Senate: What Changed",
+      "source_host": "www.military.com",
+      "source_url": "https://www.military.com/senate-passes-benefits-bill-for-millions-of-veterans-and-families-drops-disability-cuts",
+      "source_published_at": "2026-12-12",
       "content_label": "Recent source context",
-      "excerpt": "Senators announced a bipartisan deal Friday to drop a section from the sweeping Take Care of America’s Veterans Act that had proposed changes to VA ...",
+      "excerpt": "The TCAVA veterans benefits bill passed the Senate without tinnitus and sleep apnea rating cuts. See what it includes and what happens next.",
       "domains": [
         "benefits"
       ]
@@ -116,18 +116,17 @@
       "excerpt": "NMFA’s winter newsletter highlights government funding concerns, TRICARE access, military spouse employment, and advocacy priorities heading into 2027.",
       "domains": [
         "military_family_readiness",
-        "healthcare_system",
         "employment"
       ]
     },
     {
-      "id": "a01b8fd407d777cfe5bf",
-      "title": "Blue Star Families Celebrates $1 Million Milestone Supporting Thousands of Military-Connected Families",
-      "source_host": "bluestarfam.org",
-      "source_url": "https://bluestarfam.org/news/press/blue-star-families-celebrates-1-million-milestone-supporting-thousands-of-military-connected-families",
-      "source_published_at": "2026-12-08",
+      "id": "3b35fb20c9260b24be1b",
+      "title": "Year-End Insurance Checklist for Military Families: 2027 Guide",
+      "source_host": "www.military.com",
+      "source_url": "https://www.military.com/insurance/year-end-insurance-review-checklist-military-families",
+      "source_published_at": "2026-12-11",
       "content_label": "Recent source context",
-      "excerpt": "FOR IMMEDIATE RELEASE December 8, 2026 Milestone deepens long-standing work with J.P. Morgan to strengthen military and veteran families nationwide WASHINGTON — Blue Star Families, ...",
+      "excerpt": "A PCS, new baby or new car could change your insurance needs. Review these four policies before heading into 2027.",
       "domains": [
         "military_family_readiness"
       ]
@@ -154,6 +153,18 @@
       "excerpt": "The Housing and Urban Development-VA Supportive Housing (HUD-VASH) program offers veteran housing assistance through a VA housing voucher program that pairs HUD rental support with ...",
       "domains": [
         "housing_stability"
+      ]
+    },
+    {
+      "id": "8b77ef848d516f4e81ff",
+      "title": "Michael E. DeBakey VA Medical Center",
+      "source_host": "www.va.gov",
+      "source_url": "https://www.va.gov/houston-health-care/locations/michael-e-debakey-department-of-veterans-affairs-medical-center",
+      "source_published_at": "",
+      "content_label": "Background / reference",
+      "excerpt": ", the Houston Regional Benefits Office and the Vet Center team also attended, offering healthcare enrollment, Veteran ID cards, women’s health services, toxic exposure screenings, ...",
+      "domains": [
+        "healthcare_system"
       ]
     }
   ]
