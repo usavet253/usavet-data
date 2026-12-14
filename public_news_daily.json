@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-13",
-  "generated_at": "2026-12-13T05:18:33.466585+00:00",
+  "as_of": "2026-12-14",
+  "generated_at": "2026-12-14T04:28:57.891377+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -24,25 +24,23 @@
       "name": "Military Family Readiness",
       "story_ids": [
         "e3788ea7cf9ad01d27e9",
-        "3b35fb20c9260b24be1b"
+        "ffbb1fcbac87ec4628c0"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
       "domain_context": "Family support and career continuity can be addressed together rather than through separate referrals.",
-      "planning_option": "Check whether relocation, caregiving and career support referrals can be coordinated across partner organizations.",
-      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
+      "planning_option": "Check occupation-specific licensing and credential-transfer rules in the relevant state before advising a career move.",
+      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions. Career portability: Look for state- and occupation-specific implementation dates, credential-transfer requirements and application instructions."
     },
     {
       "key": "cost_of_living",
       "name": "Cost of Living",
-      "story_ids": [
-        "51665c65900caaf862cd"
-      ],
-      "coverage_status": "selected_context",
+      "story_ids": [],
+      "coverage_status": "no_suitable_story",
       "audience": "Military and veteran households; assistance providers",
       "domain_context": "Benefit access, housing costs and household budgets may need a joint response.",
       "planning_option": "Review current assistance criteria and local capacity before directing households to financial support.",
-      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
+      "watch_next": "No source-backed follow-up can be specified from the material available for this domain."
     },
     {
       "key": "housing_stability",
@@ -120,27 +118,15 @@
       ]
     },
     {
-      "id": "3b35fb20c9260b24be1b",
-      "title": "Year-End Insurance Checklist for Military Families: 2027 Guide",
-      "source_host": "www.military.com",
-      "source_url": "https://www.military.com/insurance/year-end-insurance-review-checklist-military-families",
-      "source_published_at": "2026-12-11",
+      "id": "ffbb1fcbac87ec4628c0",
+      "title": "Building Pathways into Nursing: What It Takes to Become a Nurse as a Military Spouse",
+      "source_host": "www.militaryfamily.org",
+      "source_url": "https://www.militaryfamily.org/building-pathways-into-nursing-what-it-takes-to-become-a-nurse-as-a-military-spouse",
+      "source_published_at": "2026-12-13",
       "content_label": "Recent source context",
-      "excerpt": "A PCS, new baby or new car could change your insurance needs. Review these four policies before heading into 2027.",
+      "excerpt": "Discover how Coast Guard spouse Questie Houston navigated nursing education, licensure, and military relocation to enter the nursing workforce.",
       "domains": [
         "military_family_readiness"
-      ]
-    },
-    {
-      "id": "51665c65900caaf862cd",
-      "title": "GSA acquires VA’s remaining vehicle fleet in cost-saving measure",
-      "source_host": "federalnewsnetwork.com",
-      "source_url": "https://federalnewsnetwork.com/federal-newscast/2026/12/gsa-acquires-vas-remaining-vehicle-fleet-in-cost-saving-measure",
-      "source_published_at": "2026-12-09",
-      "content_label": "Recent source context",
-      "excerpt": "A GSA press release says that centralizing the fleet will lower costs for maintenance, replacement and fuel.",
-      "domains": [
-        "cost_of_living"
       ]
     },
     {
