@@ -1,17 +1,5 @@
 [
   {
-    "time": "2026-06-14T15:20:09Z",
-    "as_of": "2026-06-14",
-    "overall_score": 49.58,
-    "trend": "improving",
-    "housing_stability": 54.34,
-    "cost_of_living": 44.51,
-    "employment": 69.38,
-    "benefits": 36.73,
-    "healthcare_system": 54.32,
-    "military_family_readiness": 38.2
-  },
-  {
     "time": "2026-06-15T18:02:55Z",
     "as_of": "2026-06-15",
     "overall_score": 50.38,
@@ -2158,5 +2146,17 @@
     "benefits": 25.66,
     "healthcare_system": 48.45,
     "military_family_readiness": 30.28
+  },
+  {
+    "time": "2026-12-15T10:52:27Z",
+    "as_of": "2026-12-15",
+    "overall_score": 42.16,
+    "trend": "declining",
+    "housing_stability": 33.83,
+    "cost_of_living": 44.58,
+    "employment": 56.22,
+    "benefits": 31.36,
+    "healthcare_system": 55.87,
+    "military_family_readiness": 31.08
   }
 ]
