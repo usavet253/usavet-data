@@ -2,21 +2,21 @@
   "schema_version": "1.0.0",
   "artifact_type": "public_topic_daily",
   "as_of": "2026-12-16",
-  "generated_at": "2026-12-16T06:40:36.023367+00:00",
-  "overall_score": 49.16,
+  "generated_at": "2026-12-16T21:51:56.706580+00:00",
+  "overall_score": 49.66,
   "coverage_note": "Automated reader explanations from saved EagleONE outputs. Selected source records do not independently verify claims or establish the cause of a score change.",
   "domains": [
     {
       "key": "benefits",
       "name": "Benefits",
-      "score": 33.07,
+      "score": 30.75,
       "prior_score": 31.36,
-      "delta": 1.71,
+      "delta": -0.61,
       "prior_as_of": "2026-12-15",
       "scope": "Access to benefits, compensation, and benefits-navigation support.",
-      "reading_meaning": "EagleONE's published reading is 33.07. It describes the model's assessment of this domain rather than every household's experience.",
+      "reading_meaning": "EagleONE's published reading is 30.75. It describes the model's assessment of this domain rather than every household's experience.",
       "what_informed": "Selected records associated with this topic come from www.vfw.org, www.va.gov. The dated titles below identify their subjects. Reference pages and indicators are included alongside stories; their presence alone does not establish a new event or explain the full score.",
-      "comparison_text": "The report dated 2026-12-16 records 33.07, compared with 31.36 in the report dated 2026-12-15. The reported change is +1.71 points.",
+      "comparison_text": "The report dated 2026-12-16 records 30.75, compared with 31.36 in the report dated 2026-12-15. The reported change is -0.61 points.",
       "why_it_matters": "Benefits information can affect household income and planning. Relevance depends on the benefit and household circumstances.",
       "sources": [
         {
@@ -68,7 +68,7 @@
       "questions": [
         {
           "question": "Does this reading mean my benefits changed?",
-          "answer": "A domain reading alone does not establish a change to your payments, eligibility, or claim. Check the linked benefit information and any official notice that applies to you. The report dated 2026-12-16 records 33.07, compared with 31.36 in the report dated 2026-12-15. The reported change is +1.71 points.",
+          "answer": "A domain reading alone does not establish a change to your payments, eligibility, or claim. Check the linked benefit information and any official notice that applies to you. The report dated 2026-12-16 records 30.75, compared with 31.36 in the report dated 2026-12-15. The reported change is -0.61 points.",
           "source_ids": []
         },
         {
@@ -85,14 +85,14 @@
     {
       "key": "military_family_readiness",
       "name": "Military Family Readiness",
-      "score": 44.27,
+      "score": 42.27,
       "prior_score": 31.08,
-      "delta": 13.19,
+      "delta": 11.19,
       "prior_as_of": "2026-12-15",
       "scope": "Conditions supporting military households through moves, deployment, caregiving, and everyday responsibilities.",
-      "reading_meaning": "EagleONE's published reading is 44.27. It describes the model's assessment of this domain rather than every household's experience.",
+      "reading_meaning": "EagleONE's published reading is 42.27. It describes the model's assessment of this domain rather than every household's experience.",
       "what_informed": "Selected records associated with this topic come from www.militaryfamily.org, bluestarfam.org. The dated titles below identify their subjects. Reference pages and indicators are included alongside stories; their presence alone does not establish a new event or explain the full score.",
-      "comparison_text": "The report dated 2026-12-16 records 44.27, compared with 31.08 in the report dated 2026-12-15. The reported change is +13.19 points.",
+      "comparison_text": "The report dated 2026-12-16 records 42.27, compared with 31.08 in the report dated 2026-12-15. The reported change is +11.19 points.",
       "why_it_matters": "Work, childcare, care access, and relocation can interact within a household. The relevant combination differs for each family.",
       "sources": [
         {
@@ -144,7 +144,7 @@
       "questions": [
         {
           "question": "Does this reading describe my family's readiness?",
-          "answer": "It describes conditions assessed across this topic rather than your family's readiness. Consider which developments relate to your location, work, childcare, caregiving, or deployment situation. The report dated 2026-12-16 records 44.27, compared with 31.08 in the report dated 2026-12-15. The reported change is +13.19 points.",
+          "answer": "It describes conditions assessed across this topic rather than your family's readiness. Consider which developments relate to your location, work, childcare, caregiving, or deployment situation. The report dated 2026-12-16 records 42.27, compared with 31.08 in the report dated 2026-12-15. The reported change is +11.19 points.",
           "source_ids": []
         },
         {
@@ -161,14 +161,14 @@
     {
       "key": "cost_of_living",
       "name": "Cost of Living",
-      "score": 45.14,
+      "score": 44.81,
       "prior_score": 44.58,
-      "delta": 0.56,
+      "delta": 0.23,
       "prior_as_of": "2026-12-15",
       "scope": "Household affordability and the relationship between expenses and available income.",
-      "reading_meaning": "EagleONE's published reading is 45.14. It describes the model's assessment of this domain rather than every household's experience.",
+      "reading_meaning": "EagleONE's published reading is 44.81. It describes the model's assessment of this domain rather than every household's experience.",
       "what_informed": "Selected records associated with this topic come from veteran.com. The dated titles below identify their subjects. Reference pages and indicators are included alongside stories; their presence alone does not establish a new event or explain the full score.",
-      "comparison_text": "The report dated 2026-12-16 records 45.14, compared with 44.58 in the report dated 2026-12-15. The reported change is +0.56 points.",
+      "comparison_text": "The report dated 2026-12-16 records 44.81, compared with 44.58 in the report dated 2026-12-15. The reported change is +0.23 points.",
       "why_it_matters": "Housing, food, transportation, childcare, and other expenses affect how far income goes. Compare the information with your own household budget.",
       "sources": [
         {
@@ -202,7 +202,7 @@
       "questions": [
         {
           "question": "Does this reading mean my household costs changed?",
-          "answer": "It does not measure your personal expenses. Compare relevant source information with your own income and expenses. A pay or allowance reference alone does not confirm a change in your income. The report dated 2026-12-16 records 45.14, compared with 44.58 in the report dated 2026-12-15. The reported change is +0.56 points.",
+          "answer": "It does not measure your personal expenses. Compare relevant source information with your own income and expenses. A pay or allowance reference alone does not confirm a change in your income. The report dated 2026-12-16 records 44.81, compared with 44.58 in the report dated 2026-12-15. The reported change is +0.23 points.",
           "source_ids": []
         },
         {
@@ -219,14 +219,14 @@
     {
       "key": "housing_stability",
       "name": "Housing",
-      "score": 49.86,
+      "score": 50.74,
       "prior_score": 33.83,
-      "delta": 16.03,
+      "delta": 16.91,
       "prior_as_of": "2026-12-15",
       "scope": "Conditions related to maintaining housing, relocating, and accessing housing assistance.",
-      "reading_meaning": "EagleONE's published reading is 49.86. It describes the model's assessment of this domain rather than every household's experience.",
+      "reading_meaning": "EagleONE's published reading is 50.74. It describes the model's assessment of this domain rather than every household's experience.",
       "what_informed": "Selected records associated with this topic come from HUD, department.va.gov, nchv.org. The dated titles below identify their subjects. Reference pages and indicators are included alongside stories; their presence alone does not establish a new event or explain the full score.",
-      "comparison_text": "The report dated 2026-12-16 records 49.86, compared with 33.83 in the report dated 2026-12-15. The reported change is +16.03 points.",
+      "comparison_text": "The report dated 2026-12-16 records 50.74, compared with 33.83 in the report dated 2026-12-15. The reported change is +16.91 points.",
       "why_it_matters": "Rent, deposits, moving costs, and assistance availability can affect household continuity. Local circumstances matter.",
       "sources": [
         {
@@ -257,11 +257,11 @@
           "source_type": "source_reference"
         },
         {
-          "id": "6bfda59f7b4d4109fd72",
-          "title": "New on VA News",
+          "id": "0b23d820baff6ba07f6f",
+          "title": "Training Webinar",
           "publisher": "department.va.gov",
           "url": "https://department.va.gov/homeless/feed/",
-          "published": "2026-12-15",
+          "published": "2026-12-16",
           "captured": "2026-12-16",
           "source_type": "source_reference"
         },
@@ -278,7 +278,7 @@
       "questions": [
         {
           "question": "Does this reading describe housing in my area?",
-          "answer": "The domain reading alone does not establish local rent levels or assistance availability. Check each source's geography, reporting period, and program requirements. The report dated 2026-12-16 records 49.86, compared with 33.83 in the report dated 2026-12-15. The reported change is +16.03 points.",
+          "answer": "The domain reading alone does not establish local rent levels or assistance availability. Check each source's geography, reporting period, and program requirements. The report dated 2026-12-16 records 50.74, compared with 33.83 in the report dated 2026-12-15. The reported change is +16.91 points.",
           "source_ids": []
         },
         {
@@ -295,14 +295,14 @@
     {
       "key": "healthcare_system",
       "name": "Health & Care",
-      "score": 58.42,
+      "score": 61.24,
       "prior_score": 55.87,
-      "delta": 2.55,
+      "delta": 5.37,
       "prior_as_of": "2026-12-15",
       "scope": "Healthcare-system conditions relevant to finding and navigating care.",
-      "reading_meaning": "EagleONE's published reading is 58.42. It describes the model's assessment of this domain rather than every household's experience.",
-      "what_informed": "Selected records associated with this topic come from VA Facilities, www.va.gov, www.owensborotimes.com, www.stripes.com. The dated titles below identify their subjects. Reference pages and indicators are included alongside stories; their presence alone does not establish a new event or explain the full score.",
-      "comparison_text": "The report dated 2026-12-16 records 58.42, compared with 55.87 in the report dated 2026-12-15. The reported change is +2.55 points.",
+      "reading_meaning": "EagleONE's published reading is 61.24. It describes the model's assessment of this domain rather than every household's experience.",
+      "what_informed": "Selected records associated with this topic come from VA Facilities, www.va.gov, www.militarytimes.com, www.owensborotimes.com. The dated titles below identify their subjects. Reference pages and indicators are included alongside stories; their presence alone does not establish a new event or explain the full score.",
+      "comparison_text": "The report dated 2026-12-16 records 61.24, compared with 55.87 in the report dated 2026-12-15. The reported change is +5.37 points.",
       "why_it_matters": "Referrals, travel, coverage, appointment availability, and caregiving responsibilities can affect families differently.",
       "sources": [
         {
@@ -324,6 +324,15 @@
           "source_type": "source_reference"
         },
         {
+          "id": "939011d9e2d0b1303978",
+          "title": "Restructure for Impact and Sustainability Effort",
+          "publisher": "www.militarytimes.com",
+          "url": "https://www.militarytimes.com/news/pentagon-congress/2026/02/11/va-reorganization-projected-to-cost-at-least-312-million/",
+          "published": "",
+          "captured": "2026-12-16",
+          "source_type": "source_reference"
+        },
+        {
           "id": "a01a70b4a1ed1f497ff0",
           "title": "Veteran-owned healthcare practice to offer primary care, behavioral health services in Owensboro",
           "publisher": "www.owensborotimes.com",
@@ -331,30 +340,21 @@
           "published": "2026-12-14",
           "captured": "2026-12-16",
           "source_type": "source_reference"
-        },
-        {
-          "id": "eda8776f90e91e6a7348",
-          "title": "Congress allocates $1.6 billion for new veterans hospital in Indianapolis",
-          "publisher": "www.stripes.com",
-          "url": "https://www.stripes.com/veterans/2026-12-14/congress-new-veterans-hospital-indianapolis-23759185.html",
-          "published": "",
-          "captured": "2026-12-16",
-          "source_type": "source_reference"
         }
       ],
       "questions": [
         {
           "question": "Does this reading tell me when I can get care?",
-          "answer": "The domain reading does not establish appointment availability at a particular facility. Confirm services, referrals, coverage, and appointment options with the provider. The report dated 2026-12-16 records 58.42, compared with 55.87 in the report dated 2026-12-15. The reported change is +2.55 points.",
+          "answer": "The domain reading does not establish appointment availability at a particular facility. Confirm services, referrals, coverage, and appointment options with the provider. The report dated 2026-12-16 records 61.24, compared with 55.87 in the report dated 2026-12-15. The reported change is +5.37 points.",
           "source_ids": []
         },
         {
           "question": "Which source information can I check in this report?",
-          "answer": "This report lists VA facility indicator; Johnson City VA Medical Center; Veteran-owned healthcare practice to offer primary care, behavioral health services in Owensboro. Check the recorded dates and open the available source links below. Confirm which details apply to your location and circumstances.",
+          "answer": "This report lists VA facility indicator; Johnson City VA Medical Center; Restructure for Impact and Sustainability Effort. Check the recorded dates and open the available source links below. Confirm which details apply to your location and circumstances.",
           "source_ids": [
             "f9916d4bfb774b75edd7",
             "757fa897769d50998dde",
-            "a01a70b4a1ed1f497ff0"
+            "939011d9e2d0b1303978"
           ]
         }
       ]
@@ -362,14 +362,14 @@
     {
       "key": "employment",
       "name": "Work & Careers",
-      "score": 64.17,
+      "score": 68.14,
       "prior_score": 56.22,
-      "delta": 7.95,
+      "delta": 11.92,
       "prior_as_of": "2026-12-15",
       "scope": "Employment conditions relevant to veterans, transitioning service members, and military spouses.",
-      "reading_meaning": "EagleONE's published reading is 64.17. It describes the model's assessment of this domain rather than every household's experience.",
+      "reading_meaning": "EagleONE's published reading is 68.14. It describes the model's assessment of this domain rather than every household's experience.",
       "what_informed": "Selected records associated with this topic come from Census, www.dol.gov, www.apprenticeship.gov. The dated titles below identify their subjects. Reference pages and indicators are included alongside stories; their presence alone does not establish a new event or explain the full score.",
-      "comparison_text": "The report dated 2026-12-16 records 64.17, compared with 56.22 in the report dated 2026-12-15. The reported change is +7.95 points.",
+      "comparison_text": "The report dated 2026-12-16 records 68.14, compared with 56.22 in the report dated 2026-12-15. The reported change is +11.92 points.",
       "why_it_matters": "Job opportunities, licensing, credentials, and relocation can affect income continuity. Requirements vary by occupation and location.",
       "sources": [
         {
@@ -403,7 +403,7 @@
       "questions": [
         {
           "question": "Does this reading predict whether I will find a job?",
-          "answer": "It assesses employment-related conditions within the model. Your opportunities depend on occupation, location, experience, credentials, and the requirements of individual positions. The report dated 2026-12-16 records 64.17, compared with 56.22 in the report dated 2026-12-15. The reported change is +7.95 points.",
+          "answer": "It assesses employment-related conditions within the model. Your opportunities depend on occupation, location, experience, credentials, and the requirements of individual positions. The report dated 2026-12-16 records 68.14, compared with 56.22 in the report dated 2026-12-15. The reported change is +11.92 points.",
           "source_ids": []
         },
         {

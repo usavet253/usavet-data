@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
   "as_of": "2026-12-16",
-  "generated_at": "2026-12-16T06:40:34.878778+00:00",
+  "generated_at": "2026-12-16T21:51:55.747133+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -22,8 +22,8 @@
       "key": "military_family_readiness",
       "name": "Military Family Readiness",
       "story_ids": [
-        "e3788ea7cf9ad01d27e9",
-        "031b3503b68e5b948ff4"
+        "031b3503b68e5b948ff4",
+        "baaf3b8e1485e412f186"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -57,25 +57,25 @@
       "key": "healthcare_system",
       "name": "Healthcare System",
       "story_ids": [
-        "4ebc104d589de5d986a8"
+        "09a03be6d5a73a2c35fd"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
       "domain_context": "Care access should be considered alongside housing continuity and family support.",
-      "planning_option": "Check care-navigation handoffs and current service availability with the provider before changing referrals.",
-      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
+      "planning_option": "If considering the source for care referrals, confirm eligibility, coverage, location and current availability with the provider first.",
+      "watch_next": "Care delivery: Look for participating providers, insurance coverage, referral procedures and local appointment availability."
     },
     {
       "key": "employment",
       "name": "Employment",
       "story_ids": [
-        "a2c589a5fdb7e5b5dc74"
+        "fa29009c42bb559db6d3"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, military spouses, employers and workforce partners",
       "domain_context": "Career mobility can connect workforce policy, employers and military-family support.",
-      "planning_option": "Check occupation-specific licensing and credential-transfer rules in the relevant state before advising a career move.",
-      "watch_next": "Career portability: Look for state- and occupation-specific implementation dates, credential-transfer requirements and application instructions."
+      "planning_option": "Check licensing and credential-transfer requirements in the relevant state before advising a career move.",
+      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
     }
   ],
   "stories": [
@@ -92,18 +92,6 @@
       ]
     },
     {
-      "id": "e3788ea7cf9ad01d27e9",
-      "title": "Winter Edition 2026 State of the Military Family® Video Newsletter",
-      "source_host": "www.militaryfamily.org",
-      "source_url": "https://www.militaryfamily.org/winter-edition-2026-state-of-the-military-family-video-newsletter",
-      "source_published_at": "2026-12-09",
-      "content_label": "Recent source context",
-      "excerpt": "NMFA’s winter newsletter highlights government funding concerns, TRICARE access, military spouse employment, and advocacy priorities heading into 2027.",
-      "domains": [
-        "military_family_readiness"
-      ]
-    },
-    {
       "id": "031b3503b68e5b948ff4",
       "title": "How an NMFA Scholarship Is Helping Mesha Jackson Turn Passion into Purpose",
       "source_host": "www.militaryfamily.org",
@@ -111,6 +99,18 @@
       "source_published_at": "2026-12-05",
       "content_label": "Recent source context",
       "excerpt": "Meet Mesha Jackson, a military spouse, educator, and nonprofit founder whose NMFA scholarship is helping her build a portable career and empower children.",
+      "domains": [
+        "military_family_readiness"
+      ]
+    },
+    {
+      "id": "baaf3b8e1485e412f186",
+      "title": "Meal Kits and Baby Showers: Military Families With Financial Struggles Receive Holiday Help",
+      "source_host": "www.military.com",
+      "source_url": "https://www.military.com/baby-showers-and-meal-kits-150-military-families-get-help-from-operation-homefront-as-us-costs-remain-high",
+      "source_published_at": "2026-12-14",
+      "content_label": "Recent source context",
+      "excerpt": "Operation Homefront hosted military families in Norfolk with meal kits, gift cards and baby gifts as surveys show many face food insecurity.",
       "domains": [
         "military_family_readiness"
       ]
@@ -128,25 +128,25 @@
       ]
     },
     {
-      "id": "4ebc104d589de5d986a8",
-      "title": "Johnson City VA Medical Center",
-      "source_host": "www.va.gov",
-      "source_url": "https://www.va.gov/mountain-home-health-care/locations/james-h-quillen-department-of-veterans-affairs-medical-center",
-      "source_published_at": "",
-      "content_label": "Background / reference",
-      "excerpt": "(VAMC). Read on to learn more about Nurse Claman—a proud VA nurse whose authenticity and empathy allow him to easily connect with his patients and ...",
+      "id": "09a03be6d5a73a2c35fd",
+      "title": "When veterans face mental health emergencies, the care they receive can depend on which VA facility they visit",
+      "source_host": "federalnewsnetwork.com",
+      "source_url": "https://federalnewsnetwork.com/veterans-affairs/2026/12/when-veterans-face-mental-health-emergencies-the-care-they-receive-can-depend-on-which-va-facility-they-visit",
+      "source_published_at": "2026-12-16",
+      "content_label": "Published on report date",
+      "excerpt": "\"If you don't have these formal agreements, there are potential delays to the treatment and care of those very vulnerable veterans,\" said Dr. David Krulak.",
       "domains": [
         "healthcare_system"
       ]
     },
     {
-      "id": "a2c589a5fdb7e5b5dc74",
-      "title": "hiring pathway",
-      "source_host": "news.va.gov",
-      "source_url": "https://news.va.gov/?s=hiring+pathway",
-      "source_published_at": "",
-      "content_label": "Background / reference",
-      "excerpt": "can help retain qualified health professions trainees, strengthen the VA workforce and support continuity of care for the Veterans they serve. Building a career through ...",
+      "id": "fa29009c42bb559db6d3",
+      "title": "MyPay Mobile App Rolls Out, Seen as 'Boon' for Workforce",
+      "source_host": "www.war.gov",
+      "source_url": "https://www.war.gov/News/News-Stories/Article/Article/4678324/mypay-mobile-app-rolls-out-seen-as-boon-for-workforce",
+      "source_published_at": "2026-12-16",
+      "content_label": "Published on report date",
+      "excerpt": "To ensure accurate pay for service members and War Department civilians, there's now an app for that. The myPay app is available from the DFAS ...",
       "domains": [
         "employment"
       ]
