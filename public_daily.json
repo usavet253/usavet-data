@@ -1,8 +1,8 @@
 {
   "as_of": "2026-12-16",
-  "generated_at": "2026-12-16T06:37:33Z",
-  "overall_score": 49.16,
-  "score": 49.16,
+  "generated_at": "2026-12-16T21:48:05Z",
+  "overall_score": 49.66,
+  "score": 49.66,
   "status_band": "Elevated Pressure",
   "band": "Elevated Pressure",
   "trend": "improving",
@@ -15,39 +15,39 @@
   },
   "schema_version": "1.0.0",
   "index": {
-    "overall_score": 49.16,
+    "overall_score": 49.66,
     "band": "Elevated Pressure",
     "status_band": "Elevated Pressure",
     "trend": "improving",
     "pressure_label": "Elevated Pressure",
     "source_quality": "High Confidence"
   },
-  "summary": "The national system is currently operating in the elevated pressure range with an official composite index reading of 49.16.",
+  "summary": "The national system is currently operating in the elevated pressure range with an official composite index reading of 49.66.",
   "notes": [
-    "Housing Stability score: 49.86",
-    "Employment score: 64.17",
-    "Military Family Readiness score: 44.27",
-    "Cost of Living score: 45.14",
-    "Healthcare System score: 58.42",
-    "Benefits score: 33.07"
+    "Housing Stability score: 50.74",
+    "Employment score: 68.14",
+    "Military Family Readiness score: 42.27",
+    "Cost of Living score: 44.81",
+    "Healthcare System score: 61.24",
+    "Benefits score: 30.75"
   ],
   "domains": {
-    "housing_stability": 49.86,
-    "employment": 64.17,
-    "military_family_readiness": 44.27,
-    "cost_of_living": 45.14,
-    "healthcare_system": 58.42,
-    "benefits": 33.07
+    "housing_stability": 50.74,
+    "employment": 68.14,
+    "military_family_readiness": 42.27,
+    "cost_of_living": 44.81,
+    "healthcare_system": 61.24,
+    "benefits": 30.75
   },
   "brief": {
-    "headline": "The national system is currently operating in the elevated pressure range with an official composite index reading of 49.16.",
+    "headline": "The national system is currently operating in the elevated pressure range with an official composite index reading of 49.66.",
     "notes": [
-      "Housing Stability score: 49.86",
-      "Employment score: 64.17",
-      "Military Family Readiness score: 44.27",
-      "Cost of Living score: 45.14",
-      "Healthcare System score: 58.42",
-      "Benefits score: 33.07"
+      "Housing Stability score: 50.74",
+      "Employment score: 68.14",
+      "Military Family Readiness score: 42.27",
+      "Cost of Living score: 44.81",
+      "Healthcare System score: 61.24",
+      "Benefits score: 30.75"
     ]
   },
   "history": [
@@ -2200,16 +2200,16 @@
       "military_family_readiness": 31.08
     },
     {
-      "time": "2026-12-16T06:37:33Z",
+      "time": "2026-12-16T21:48:05Z",
       "as_of": "2026-12-16",
-      "overall_score": 49.16,
+      "overall_score": 49.66,
       "trend": "improving",
-      "housing_stability": 49.86,
-      "cost_of_living": 45.14,
-      "employment": 64.17,
-      "benefits": 33.07,
-      "healthcare_system": 58.42,
-      "military_family_readiness": 44.27
+      "housing_stability": 50.74,
+      "cost_of_living": 44.81,
+      "employment": 68.14,
+      "benefits": 30.75,
+      "healthcare_system": 61.24,
+      "military_family_readiness": 42.27
     }
   ]
 }

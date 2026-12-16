@@ -2148,15 +2148,15 @@
     "military_family_readiness": 31.08
   },
   {
-    "time": "2026-12-16T06:37:33Z",
+    "time": "2026-12-16T21:48:05Z",
     "as_of": "2026-12-16",
-    "overall_score": 49.16,
+    "overall_score": 49.66,
     "trend": "improving",
-    "housing_stability": 49.86,
-    "cost_of_living": 45.14,
-    "employment": 64.17,
-    "benefits": 33.07,
-    "healthcare_system": 58.42,
-    "military_family_readiness": 44.27
+    "housing_stability": 50.74,
+    "cost_of_living": 44.81,
+    "employment": 68.14,
+    "benefits": 30.75,
+    "healthcare_system": 61.24,
+    "military_family_readiness": 42.27
   }
 ]
