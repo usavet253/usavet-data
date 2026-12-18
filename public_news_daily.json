@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-17",
-  "generated_at": "2026-12-17T18:33:47.833435+00:00",
+  "as_of": "2026-12-18",
+  "generated_at": "2026-12-18T18:15:32.130667+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -10,39 +10,37 @@
       "key": "benefits",
       "name": "Benefits",
       "story_ids": [
-        "526430cb1da777eed732",
-        "a582b80827429868955c"
+        "ec145eee52e61738b00f",
+        "215a57b87f7b779fcbd8"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, dependents and benefits-navigation teams",
       "domain_context": "Benefits navigation can connect eligible households with support across several services.",
-      "planning_option": "Check official VA and Social Security announcements before advising households about payment changes. A reported possibility is not a confirmed VA rate change.",
-      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions. Payment confirmation: Look for an official VA announcement establishing whether a 2027 adjustment applies, its effective date and payment timing."
+      "planning_option": "Review unresolved applications and referral handoffs before promising payment or eligibility.",
+      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions. Benefits updates: Look for official VA rate-table revisions, effective dates and affected payment categories; a reference page alone does not announce a change."
     },
     {
       "key": "military_family_readiness",
       "name": "Military Family Readiness",
       "story_ids": [
-        "7f5238ea808d7eac4fc0",
-        "ffbb1fcbac87ec4628c0"
+        "defdbf62a2c42b4c9dfc",
+        "e91339f1f3483114c063"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
       "domain_context": "Family support and career continuity can be addressed together rather than through separate referrals.",
-      "planning_option": "Check occupation-specific licensing and credential-transfer rules in the relevant state before advising a career move.",
-      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions. Career portability: Look for state- and occupation-specific implementation dates, credential-transfer requirements and application instructions."
+      "planning_option": "Check whether relocation, caregiving and career support referrals can be coordinated across partner organizations.",
+      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
     },
     {
       "key": "cost_of_living",
       "name": "Cost of Living",
-      "story_ids": [
-        "b55b2a6f48bbd5b25184"
-      ],
-      "coverage_status": "selected_context",
+      "story_ids": [],
+      "coverage_status": "no_suitable_story",
       "audience": "Military and veteran households; assistance providers",
       "domain_context": "Benefit access, housing costs and household budgets may need a joint response.",
       "planning_option": "Review current assistance criteria and local capacity before directing households to financial support.",
-      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
+      "watch_next": "No source-backed follow-up can be specified from the material available for this domain."
     },
     {
       "key": "housing_stability",
@@ -60,7 +58,8 @@
       "key": "healthcare_system",
       "name": "Healthcare System",
       "story_ids": [
-        "09a03be6d5a73a2c35fd"
+        "09a03be6d5a73a2c35fd",
+        "f379b63f2e2a05ce5829"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
@@ -84,63 +83,51 @@
   ],
   "stories": [
     {
-      "id": "526430cb1da777eed732",
-      "title": "Congress passes VA overhaul bill with boost for combat-wounded vets",
-      "source_host": "www.govexec.com",
-      "source_url": "https://www.govexec.com/pay-benefits/2026/12/congress-passes-va-overhaul-bill-boost-combat-wounded-vets/417850",
+      "id": "ec145eee52e61738b00f",
+      "title": "has a history of its own",
+      "source_host": "veteransbreakfastclub.org",
+      "source_url": "https://veteransbreakfastclub.org/the-oath-a-history",
       "source_published_at": "2026-12-17",
-      "content_label": "Published on report date",
-      "excerpt": "The controversial Taking Care of America’s Veterans Act could be sent to the president’s desk this week, after senators beefed up a provision for combat-injured ...",
+      "content_label": "Recent source context",
+      "excerpt": "grounded in freedom of religion: it’s a concession to religious groups, including Quakers, whose beliefs prevented them from taking oaths. ]]> Military health system faces ...",
       "domains": [
         "benefits"
       ]
     },
     {
-      "id": "a582b80827429868955c",
-      "title": "When Are VA Disability Benefits Being Paid in January 2027?",
+      "id": "215a57b87f7b779fcbd8",
+      "title": "Current Veterans disability compensation rates",
+      "source_host": "www.va.gov",
+      "source_url": "https://www.va.gov/disability/compensation-rates/veteran-rates",
+      "source_published_at": "2026-12-17",
+      "content_label": "Recent source context",
+      "excerpt": "Review 2027 Veterans disability compensation rates. Use our compensation benefits rate tables to find your monthly payment amount.",
+      "domains": [
+        "benefits"
+      ]
+    },
+    {
+      "id": "defdbf62a2c42b4c9dfc",
+      "title": "Congress Passes Major VA Bill: What It Means for Thousands of Veterans",
       "source_host": "biztoc.com",
-      "source_url": "https://biztoc.com/x/6cd8345ac4b72247",
-      "source_published_at": "2026-12-16",
-      "content_label": "Recent source context",
-      "excerpt": "Millions of U.S. veterans receiving disability benefits from the Department of Veterans Affairs (VA) will see higher payments in January 2027, following a 3.6 percent ...",
-      "domains": [
-        "benefits"
-      ]
-    },
-    {
-      "id": "7f5238ea808d7eac4fc0",
-      "title": "Congress sends sweeping veterans benefits bill to Trump for signature",
-      "source_host": "www.militarytimes.com",
-      "source_url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/16/congress-sends-sweeping-veterans-benefits-bill-to-trump-for-signature",
+      "source_url": "https://biztoc.com/x/f8d05df360542c3a",
       "source_published_at": "2026-12-17",
-      "content_label": "Published on report date",
-      "excerpt": "The bill boosts benefits for 59,000 combat-injured military retirees and allows surviving spouses to remarry before age 55 without losing their VA payments.",
-      "domains": [
-        "military_family_readiness"
-      ]
-    },
-    {
-      "id": "ffbb1fcbac87ec4628c0",
-      "title": "Building Pathways into Nursing: What It Takes to Become a Nurse as a Military Spouse",
-      "source_host": "www.militaryfamily.org",
-      "source_url": "https://www.militaryfamily.org/building-pathways-into-nursing-what-it-takes-to-become-a-nurse-as-a-military-spouse",
-      "source_published_at": "2026-12-13",
       "content_label": "Recent source context",
-      "excerpt": "Discover how Coast Guard spouse Questie Houston navigated nursing education, licensure, and military relocation to enter the nursing workforce.",
+      "excerpt": "Congress has passed sweeping legislation that will increase benefits for thousands of disabled veterans, expand financial support for military families and improve access to health ...",
       "domains": [
         "military_family_readiness"
       ]
     },
     {
-      "id": "b55b2a6f48bbd5b25184",
-      "title": "Show HN: 2027 Military Pay Chart – Basic Pay, Bah and Bas Calculator",
-      "source_host": "2027militarypaychart.com",
-      "source_url": "https://2027militarypaychart.com/",
+      "id": "e91339f1f3483114c063",
+      "title": "Veterans groups band together to support sweeping benefits bill ahead of vote in the House",
+      "source_host": "www.stripes.com",
+      "source_url": "https://www.stripes.com/veterans/2026-12-16/veterans-groups-sweeping-benefits-bill-23777315.html",
       "source_published_at": "2026-12-16",
       "content_label": "Recent source context",
-      "excerpt": "Calculate projected 2027 military basic pay plus BAH and BAS by rank and years of service, with full E-1 to O-10 pay tables across all ...",
+      "excerpt": "The legislation contains 62 measures for reforming health care and improving benefits for veterans, their families and caregivers. top Veterans stories",
       "domains": [
-        "cost_of_living"
+        "military_family_readiness"
       ]
     },
     {
@@ -163,6 +150,18 @@
       "source_published_at": "2026-12-16",
       "content_label": "Recent source context",
       "excerpt": "\"If you don't have these formal agreements, there are potential delays to the treatment and care of those very vulnerable veterans,\" said Dr. David Krulak.",
+      "domains": [
+        "healthcare_system"
+      ]
+    },
+    {
+      "id": "f379b63f2e2a05ce5829",
+      "title": "US Navy Investigates After Mental Health Director Found Dead",
+      "source_host": "biztoc.com",
+      "source_url": "https://biztoc.com/x/57d695ae38b8b861",
+      "source_published_at": "2026-12-16",
+      "content_label": "Recent source context",
+      "excerpt": "The U.S. Navy's civilian agents and local police in Guam are investigating the death of a \"selfless\" American service member who led mental health services ...",
       "domains": [
         "healthcare_system"
       ]
