@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-18",
-  "generated_at": "2026-12-18T18:15:32.130667+00:00",
+  "as_of": "2026-12-19",
+  "generated_at": "2026-12-19T17:45:05.556806+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -10,7 +10,7 @@
       "key": "benefits",
       "name": "Benefits",
       "story_ids": [
-        "ec145eee52e61738b00f",
+        "ebb07df00f4aaae7a32d",
         "215a57b87f7b779fcbd8"
       ],
       "coverage_status": "selected_context",
@@ -23,8 +23,8 @@
       "key": "military_family_readiness",
       "name": "Military Family Readiness",
       "story_ids": [
-        "defdbf62a2c42b4c9dfc",
-        "e91339f1f3483114c063"
+        "e91339f1f3483114c063",
+        "f63e8eed83a77f4d0b22"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -58,8 +58,7 @@
       "key": "healthcare_system",
       "name": "Healthcare System",
       "story_ids": [
-        "09a03be6d5a73a2c35fd",
-        "f379b63f2e2a05ce5829"
+        "09a03be6d5a73a2c35fd"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
@@ -71,8 +70,7 @@
       "key": "employment",
       "name": "Employment",
       "story_ids": [
-        "5eedf138b16f0a6c3a82",
-        "fa29009c42bb559db6d3"
+        "8c8534e92dfd2848becb"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, military spouses, employers and workforce partners",
@@ -83,13 +81,13 @@
   ],
   "stories": [
     {
-      "id": "ec145eee52e61738b00f",
-      "title": "has a history of its own",
-      "source_host": "veteransbreakfastclub.org",
-      "source_url": "https://veteransbreakfastclub.org/the-oath-a-history",
-      "source_published_at": "2026-12-17",
+      "id": "ebb07df00f4aaae7a32d",
+      "title": "A Michigan veteran applied for disability benefits six months before he died in 2015; his widow was refused property tax relief because the approval came years later, but judges have now upheld her exemption",
+      "source_host": "timesofindia.indiatimes.com",
+      "source_url": "https://timesofindia.indiatimes.com/world/us/a-michigan-veteran-applied-for-disability-benefits-six-months-before-he-died-in-2015-his-widow-was-refused-property-tax-relief-because-the-approval-came-years-later-but-judges-have-now-upheld-her-exemption/articleshow/136847481.cms",
+      "source_published_at": "2026-12-18",
       "content_label": "Recent source context",
-      "excerpt": "grounded in freedom of religion: it’s a concession to religious groups, including Quakers, whose beliefs prevented them from taking oaths. ]]> Military health system faces ...",
+      "excerpt": "A Michigan appeals court has upheld a widow's property tax exemption after the VA retrospectively awarded her late husband a 100% disability rating. The court ...",
       "domains": [
         "benefits"
       ]
@@ -107,18 +105,6 @@
       ]
     },
     {
-      "id": "defdbf62a2c42b4c9dfc",
-      "title": "Congress Passes Major VA Bill: What It Means for Thousands of Veterans",
-      "source_host": "biztoc.com",
-      "source_url": "https://biztoc.com/x/f8d05df360542c3a",
-      "source_published_at": "2026-12-17",
-      "content_label": "Recent source context",
-      "excerpt": "Congress has passed sweeping legislation that will increase benefits for thousands of disabled veterans, expand financial support for military families and improve access to health ...",
-      "domains": [
-        "military_family_readiness"
-      ]
-    },
-    {
       "id": "e91339f1f3483114c063",
       "title": "Veterans groups band together to support sweeping benefits bill ahead of vote in the House",
       "source_host": "www.stripes.com",
@@ -126,6 +112,18 @@
       "source_published_at": "2026-12-16",
       "content_label": "Recent source context",
       "excerpt": "The legislation contains 62 measures for reforming health care and improving benefits for veterans, their families and caregivers. top Veterans stories",
+      "domains": [
+        "military_family_readiness"
+      ]
+    },
+    {
+      "id": "f63e8eed83a77f4d0b22",
+      "title": "Group seeks to help N.B. military families separated this season with deployment support bags",
+      "source_host": "www.cbc.ca",
+      "source_url": "https://www.cbc.ca/news/canada/new-brunswick/deployment-support-bags-military-family-services-new-brunswick-gagetown-9.7463950",
+      "source_published_at": "2026-12-18",
+      "content_label": "Recent source context",
+      "excerpt": "A new organization in Oromocto hopes to help military families separated from their loved one this holiday season with the launch of deployment support bags.",
       "domains": [
         "military_family_readiness"
       ]
@@ -155,37 +153,13 @@
       ]
     },
     {
-      "id": "f379b63f2e2a05ce5829",
-      "title": "US Navy Investigates After Mental Health Director Found Dead",
-      "source_host": "biztoc.com",
-      "source_url": "https://biztoc.com/x/57d695ae38b8b861",
-      "source_published_at": "2026-12-16",
+      "id": "8c8534e92dfd2848becb",
+      "title": "Show HN: Tactwell – Open-source Home Assistant that runs on your Windows PC",
+      "source_host": "github.com",
+      "source_url": "https://github.com/benkilcoyne10-dev/tactwell",
+      "source_published_at": "2026-12-18",
       "content_label": "Recent source context",
-      "excerpt": "The U.S. Navy's civilian agents and local police in Guam are investigating the death of a \"selfless\" American service member who led mental health services ...",
-      "domains": [
-        "healthcare_system"
-      ]
-    },
-    {
-      "id": "5eedf138b16f0a6c3a82",
-      "title": "America's data center boom is opening up career paths for workers outside tech",
-      "source_host": "biztoc.com",
-      "source_url": "https://biztoc.com/x/1071350373a74ead",
-      "source_published_at": "2026-12-16",
-      "content_label": "Recent source context",
-      "excerpt": "Tim Chadwick is an area operations manager at Google. Maddie McGarvey for BI Tech giants are tapping military veterans to fill data center operations manager ...",
-      "domains": [
-        "employment"
-      ]
-    },
-    {
-      "id": "fa29009c42bb559db6d3",
-      "title": "MyPay Mobile App Rolls Out, Seen as 'Boon' for Workforce",
-      "source_host": "www.war.gov",
-      "source_url": "https://www.war.gov/News/News-Stories/Article/Article/4678324/mypay-mobile-app-rolls-out-seen-as-boon-for-workforce",
-      "source_published_at": "2026-12-16",
-      "content_label": "Recent source context",
-      "excerpt": "To ensure accurate pay for service members and War Department civilians, there's now an app for that. The myPay app is available from the DFAS ...",
+      "excerpt": "\"open-source JARVIS\" I wanted a JARVIS for my first home I bought as a 31-year-old army veteran. I was starting my own personal training company, ...",
       "domains": [
         "employment"
       ]
