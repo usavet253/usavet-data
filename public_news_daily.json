@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-19",
-  "generated_at": "2026-12-19T17:45:05.556806+00:00",
+  "as_of": "2026-12-20",
+  "generated_at": "2026-12-20T17:54:15.484477+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -23,8 +23,8 @@
       "key": "military_family_readiness",
       "name": "Military Family Readiness",
       "story_ids": [
-        "e91339f1f3483114c063",
-        "f63e8eed83a77f4d0b22"
+        "0491f9844ebfcef64fca",
+        "e3788ea7cf9ad01d27e9"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -105,25 +105,25 @@
       ]
     },
     {
-      "id": "e91339f1f3483114c063",
-      "title": "Veterans groups band together to support sweeping benefits bill ahead of vote in the House",
-      "source_host": "www.stripes.com",
-      "source_url": "https://www.stripes.com/veterans/2026-12-16/veterans-groups-sweeping-benefits-bill-23777315.html",
-      "source_published_at": "2026-12-16",
-      "content_label": "Recent source context",
-      "excerpt": "The legislation contains 62 measures for reforming health care and improving benefits for veterans, their families and caregivers. top Veterans stories",
+      "id": "0491f9844ebfcef64fca",
+      "title": "Make the Season Brighter for Military Families",
+      "source_host": "www.militaryfamily.org",
+      "source_url": "https://www.militaryfamily.org/make-the-season-brighter-for-military-families",
+      "source_published_at": "2026-12-20",
+      "content_label": "Published on report date",
+      "excerpt": "Make the season brighter for military families by giving the gift of connection, opportunity, and hope through your support of NMFA.",
       "domains": [
         "military_family_readiness"
       ]
     },
     {
-      "id": "f63e8eed83a77f4d0b22",
-      "title": "Group seeks to help N.B. military families separated this season with deployment support bags",
-      "source_host": "www.cbc.ca",
-      "source_url": "https://www.cbc.ca/news/canada/new-brunswick/deployment-support-bags-military-family-services-new-brunswick-gagetown-9.7463950",
-      "source_published_at": "2026-12-18",
+      "id": "e3788ea7cf9ad01d27e9",
+      "title": "Winter Edition 2026 State of the Military Family® Video Newsletter",
+      "source_host": "www.militaryfamily.org",
+      "source_url": "https://www.militaryfamily.org/winter-edition-2026-state-of-the-military-family-video-newsletter",
+      "source_published_at": "2026-12-09",
       "content_label": "Recent source context",
-      "excerpt": "A new organization in Oromocto hopes to help military families separated from their loved one this holiday season with the launch of deployment support bags.",
+      "excerpt": "NMFA’s winter newsletter highlights government funding concerns, TRICARE access, military spouse employment, and advocacy priorities heading into 2027.",
       "domains": [
         "military_family_readiness"
       ]
