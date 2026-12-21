@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-20",
-  "generated_at": "2026-12-20T17:54:15.484477+00:00",
+  "as_of": "2026-12-21",
+  "generated_at": "2026-12-21T21:46:24.001820+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -10,21 +10,20 @@
       "key": "benefits",
       "name": "Benefits",
       "story_ids": [
-        "ebb07df00f4aaae7a32d",
         "215a57b87f7b779fcbd8"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, dependents and benefits-navigation teams",
       "domain_context": "Benefits navigation can connect eligible households with support across several services.",
       "planning_option": "Review unresolved applications and referral handoffs before promising payment or eligibility.",
-      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions. Benefits updates: Look for official VA rate-table revisions, effective dates and affected payment categories; a reference page alone does not announce a change."
+      "watch_next": "Benefits updates: Look for official VA rate-table revisions, effective dates and affected payment categories; a reference page alone does not announce a change."
     },
     {
       "key": "military_family_readiness",
       "name": "Military Family Readiness",
       "story_ids": [
-        "0491f9844ebfcef64fca",
-        "e3788ea7cf9ad01d27e9"
+        "e3788ea7cf9ad01d27e9",
+        "db624a692e0e37551352"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -35,12 +34,14 @@
     {
       "key": "cost_of_living",
       "name": "Cost of Living",
-      "story_ids": [],
-      "coverage_status": "no_suitable_story",
+      "story_ids": [
+        "c919961e412ac7b4871a"
+      ],
+      "coverage_status": "selected_context",
       "audience": "Military and veteran households; assistance providers",
       "domain_context": "Benefit access, housing costs and household budgets may need a joint response.",
       "planning_option": "Review current assistance criteria and local capacity before directing households to financial support.",
-      "watch_next": "No source-backed follow-up can be specified from the material available for this domain."
+      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
     },
     {
       "key": "housing_stability",
@@ -58,19 +59,20 @@
       "key": "healthcare_system",
       "name": "Healthcare System",
       "story_ids": [
-        "09a03be6d5a73a2c35fd"
+        "4f5990ce77d05f29cd63"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
       "domain_context": "Care access should be considered alongside housing continuity and family support.",
-      "planning_option": "If considering the source for care referrals, confirm eligibility, coverage, location and current availability with the provider first.",
-      "watch_next": "Care delivery: Look for participating providers, insurance coverage, referral procedures and local appointment availability."
+      "planning_option": "Check care-navigation handoffs and current service availability with the provider before changing referrals.",
+      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
     },
     {
       "key": "employment",
       "name": "Employment",
       "story_ids": [
-        "8c8534e92dfd2848becb"
+        "f726a6a14e5957270cb8",
+        "0cea4256cfed0737e6e3"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, military spouses, employers and workforce partners",
@@ -81,18 +83,6 @@
   ],
   "stories": [
     {
-      "id": "ebb07df00f4aaae7a32d",
-      "title": "A Michigan veteran applied for disability benefits six months before he died in 2015; his widow was refused property tax relief because the approval came years later, but judges have now upheld her exemption",
-      "source_host": "timesofindia.indiatimes.com",
-      "source_url": "https://timesofindia.indiatimes.com/world/us/a-michigan-veteran-applied-for-disability-benefits-six-months-before-he-died-in-2015-his-widow-was-refused-property-tax-relief-because-the-approval-came-years-later-but-judges-have-now-upheld-her-exemption/articleshow/136847481.cms",
-      "source_published_at": "2026-12-18",
-      "content_label": "Recent source context",
-      "excerpt": "A Michigan appeals court has upheld a widow's property tax exemption after the VA retrospectively awarded her late husband a 100% disability rating. The court ...",
-      "domains": [
-        "benefits"
-      ]
-    },
-    {
       "id": "215a57b87f7b779fcbd8",
       "title": "Current Veterans disability compensation rates",
       "source_host": "www.va.gov",
@@ -102,18 +92,6 @@
       "excerpt": "Review 2027 Veterans disability compensation rates. Use our compensation benefits rate tables to find your monthly payment amount.",
       "domains": [
         "benefits"
-      ]
-    },
-    {
-      "id": "0491f9844ebfcef64fca",
-      "title": "Make the Season Brighter for Military Families",
-      "source_host": "www.militaryfamily.org",
-      "source_url": "https://www.militaryfamily.org/make-the-season-brighter-for-military-families",
-      "source_published_at": "2026-12-20",
-      "content_label": "Published on report date",
-      "excerpt": "Make the season brighter for military families by giving the gift of connection, opportunity, and hope through your support of NMFA.",
-      "domains": [
-        "military_family_readiness"
       ]
     },
     {
@@ -129,6 +107,30 @@
       ]
     },
     {
+      "id": "db624a692e0e37551352",
+      "title": "Military Families Report Holiday Stress and Financial Strain in New Blue Star Families Poll",
+      "source_host": "bluestarfam.org",
+      "source_url": "https://bluestarfam.org/news/press/military-families-report-holiday-stress-and-financial-strain-in-new-blue-star-families-poll",
+      "source_published_at": "2026-12-21",
+      "content_label": "Published on report date",
+      "excerpt": "New data finds military families are scaling back gifts to keep up with bills, groceries and rent December 21, 2026 Military families are heading into ...",
+      "domains": [
+        "military_family_readiness"
+      ]
+    },
+    {
+      "id": "c919961e412ac7b4871a",
+      "title": "Defense bill stalls in Senate, leaving it for Democratic-controlled Congress",
+      "source_host": "www.militarytimes.com",
+      "source_url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress",
+      "source_published_at": "2026-12-21",
+      "content_label": "Published on report date",
+      "excerpt": "Congress appears poised to break its 65-year streak of passing an annual defense policy bill that sets military pay raises and allocates funds for weapons ...",
+      "domains": [
+        "cost_of_living"
+      ]
+    },
+    {
       "id": "3855a3ce5e911b062485",
       "title": "HUD-VASH - VA Homeless Programs",
       "source_host": "department.va.gov",
@@ -141,25 +143,37 @@
       ]
     },
     {
-      "id": "09a03be6d5a73a2c35fd",
-      "title": "When veterans face mental health emergencies, the care they receive can depend on which VA facility they visit",
-      "source_host": "federalnewsnetwork.com",
-      "source_url": "https://federalnewsnetwork.com/veterans-affairs/2026/12/when-veterans-face-mental-health-emergencies-the-care-they-receive-can-depend-on-which-va-facility-they-visit",
-      "source_published_at": "2026-12-16",
-      "content_label": "Recent source context",
-      "excerpt": "\"If you don't have these formal agreements, there are potential delays to the treatment and care of those very vulnerable veterans,\" said Dr. David Krulak.",
+      "id": "4f5990ce77d05f29cd63",
+      "title": "VeteransCrisisLine.net",
+      "source_host": "www.veteranscrisisline.net",
+      "source_url": "https://www.veteranscrisisline.net/",
+      "source_published_at": "",
+      "content_label": "Background / reference",
+      "excerpt": ". Services are confidential. ]]> https://news.va.gov/152012/live-whole-health-348-take-11-minutes-to-reconnect-with-what-matters-most/feed/ 0 Free Self-Check Assessment helps Veterans spot stress early https://news.va.gov/151939/self-check-assessment-helps-spot-stress-early/ https://news.va.gov/151939/self-check-assessment-helps-spot-stress-early/#r",
       "domains": [
         "healthcare_system"
       ]
     },
     {
-      "id": "8c8534e92dfd2848becb",
-      "title": "Show HN: Tactwell – Open-source Home Assistant that runs on your Windows PC",
-      "source_host": "github.com",
-      "source_url": "https://github.com/benkilcoyne10-dev/tactwell",
-      "source_published_at": "2026-12-18",
-      "content_label": "Recent source context",
-      "excerpt": "\"open-source JARVIS\" I wanted a JARVIS for my first home I bought as a 31-year-old army veteran. I was starting my own personal training company, ...",
+      "id": "f726a6a14e5957270cb8",
+      "title": "American Notary USA",
+      "source_host": "www.americannotaryusa.com",
+      "source_url": "https://www.americannotaryusa.com/veterans",
+      "source_published_at": "2026-12-21",
+      "content_label": "Published on report date",
+      "excerpt": "provides free notary training, career roadmaps and free directory listings for transitioning service members, Veterans, military spouses and adult children (18+) building flexible, portable small ...",
+      "domains": [
+        "employment"
+      ]
+    },
+    {
+      "id": "0cea4256cfed0737e6e3",
+      "title": "Pentagon embraces generative AI but results remain unclear, review says",
+      "source_host": "www.armytimes.com",
+      "source_url": "https://www.armytimes.com/news/pentagon-congress/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear",
+      "source_published_at": "2026-12-21",
+      "content_label": "Published on report date",
+      "excerpt": "The Pentagon reported widespread use of AI tools across its workforce, but offered little evidence of improved services.",
       "domains": [
         "employment"
       ]
