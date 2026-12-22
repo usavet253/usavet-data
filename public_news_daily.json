@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-21",
-  "generated_at": "2026-12-21T21:46:24.001820+00:00",
+  "as_of": "2026-12-22",
+  "generated_at": "2026-12-22T20:00:45.160282+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -35,7 +35,7 @@
       "key": "cost_of_living",
       "name": "Cost of Living",
       "story_ids": [
-        "c919961e412ac7b4871a"
+        "db624a692e0e37551352"
       ],
       "coverage_status": "selected_context",
       "audience": "Military and veteran households; assistance providers",
@@ -47,7 +47,7 @@
       "key": "housing_stability",
       "name": "Housing Stability",
       "story_ids": [
-        "3855a3ce5e911b062485"
+        "53ea766c98587e8fb1c5"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans facing housing instability; housing and community partners",
@@ -59,7 +59,7 @@
       "key": "healthcare_system",
       "name": "Healthcare System",
       "story_ids": [
-        "4f5990ce77d05f29cd63"
+        "e3788ea7cf9ad01d27e9"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
@@ -71,7 +71,6 @@
       "key": "employment",
       "name": "Employment",
       "story_ids": [
-        "f726a6a14e5957270cb8",
         "0cea4256cfed0737e6e3"
       ],
       "coverage_status": "selected_context",
@@ -103,7 +102,8 @@
       "content_label": "Recent source context",
       "excerpt": "NMFA’s winter newsletter highlights government funding concerns, TRICARE access, military spouse employment, and advocacy priorities heading into 2027.",
       "domains": [
-        "military_family_readiness"
+        "military_family_readiness",
+        "healthcare_system"
       ]
     },
     {
@@ -112,58 +112,23 @@
       "source_host": "bluestarfam.org",
       "source_url": "https://bluestarfam.org/news/press/military-families-report-holiday-stress-and-financial-strain-in-new-blue-star-families-poll",
       "source_published_at": "2026-12-21",
-      "content_label": "Published on report date",
+      "content_label": "Recent source context",
       "excerpt": "New data finds military families are scaling back gifts to keep up with bills, groceries and rent December 21, 2026 Military families are heading into ...",
       "domains": [
-        "military_family_readiness"
-      ]
-    },
-    {
-      "id": "c919961e412ac7b4871a",
-      "title": "Defense bill stalls in Senate, leaving it for Democratic-controlled Congress",
-      "source_host": "www.militarytimes.com",
-      "source_url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress",
-      "source_published_at": "2026-12-21",
-      "content_label": "Published on report date",
-      "excerpt": "Congress appears poised to break its 65-year streak of passing an annual defense policy bill that sets military pay raises and allocates funds for weapons ...",
-      "domains": [
+        "military_family_readiness",
         "cost_of_living"
       ]
     },
     {
-      "id": "3855a3ce5e911b062485",
-      "title": "HUD-VASH - VA Homeless Programs",
-      "source_host": "department.va.gov",
-      "source_url": "https://department.va.gov/homeless/hud-vash",
-      "source_published_at": "2026-04-02",
-      "content_label": "Background / reference",
-      "excerpt": "The Housing and Urban Development-VA Supportive Housing (HUD-VASH) program offers veteran housing assistance through a VA housing voucher program that pairs HUD rental support with ...",
+      "id": "53ea766c98587e8fb1c5",
+      "title": "Supporting Aging Veterans After Homelessness",
+      "source_host": "www.rand.org",
+      "source_url": "https://www.rand.org/pubs/presentations/PTA4405-8.html",
+      "source_published_at": "2026-12-21",
+      "content_label": "Recent source context",
+      "excerpt": "RAND researchers evaluated California’s Veterans Support to Self-Reliance pilot. In this webinar, researchers and service providers discuss the evaluation findings and their experiences with the ...",
       "domains": [
         "housing_stability"
-      ]
-    },
-    {
-      "id": "4f5990ce77d05f29cd63",
-      "title": "VeteransCrisisLine.net",
-      "source_host": "www.veteranscrisisline.net",
-      "source_url": "https://www.veteranscrisisline.net/",
-      "source_published_at": "",
-      "content_label": "Background / reference",
-      "excerpt": ". Services are confidential. ]]> https://news.va.gov/152012/live-whole-health-348-take-11-minutes-to-reconnect-with-what-matters-most/feed/ 0 Free Self-Check Assessment helps Veterans spot stress early https://news.va.gov/151939/self-check-assessment-helps-spot-stress-early/ https://news.va.gov/151939/self-check-assessment-helps-spot-stress-early/#r",
-      "domains": [
-        "healthcare_system"
-      ]
-    },
-    {
-      "id": "f726a6a14e5957270cb8",
-      "title": "American Notary USA",
-      "source_host": "www.americannotaryusa.com",
-      "source_url": "https://www.americannotaryusa.com/veterans",
-      "source_published_at": "2026-12-21",
-      "content_label": "Published on report date",
-      "excerpt": "provides free notary training, career roadmaps and free directory listings for transitioning service members, Veterans, military spouses and adult children (18+) building flexible, portable small ...",
-      "domains": [
-        "employment"
       ]
     },
     {
@@ -172,7 +137,7 @@
       "source_host": "www.armytimes.com",
       "source_url": "https://www.armytimes.com/news/pentagon-congress/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear",
       "source_published_at": "2026-12-21",
-      "content_label": "Published on report date",
+      "content_label": "Recent source context",
       "excerpt": "The Pentagon reported widespread use of AI tools across its workforce, but offered little evidence of improved services.",
       "domains": [
         "employment"
