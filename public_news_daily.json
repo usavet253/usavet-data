@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-22",
-  "generated_at": "2026-12-22T20:00:45.160282+00:00",
+  "as_of": "2026-12-23",
+  "generated_at": "2026-12-23T19:42:13.468512+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -10,13 +10,14 @@
       "key": "benefits",
       "name": "Benefits",
       "story_ids": [
-        "215a57b87f7b779fcbd8"
+        "215a57b87f7b779fcbd8",
+        "b0b7523da109ee3054a6"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, dependents and benefits-navigation teams",
       "domain_context": "Benefits navigation can connect eligible households with support across several services.",
       "planning_option": "Review unresolved applications and referral handoffs before promising payment or eligibility.",
-      "watch_next": "Benefits updates: Look for official VA rate-table revisions, effective dates and affected payment categories; a reference page alone does not announce a change."
+      "watch_next": "Benefits updates: Look for official VA rate-table revisions, effective dates and affected payment categories; a reference page alone does not announce a change. The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
     },
     {
       "key": "military_family_readiness",
@@ -47,13 +48,14 @@
       "key": "housing_stability",
       "name": "Housing Stability",
       "story_ids": [
-        "53ea766c98587e8fb1c5"
+        "53ea766c98587e8fb1c5",
+        "157686e0a2c322be6c81"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans facing housing instability; housing and community partners",
       "domain_context": "Housing support can connect rental assistance with care and case management.",
       "planning_option": "Confirm local housing referral routes, eligibility and available capacity with the responsible provider.",
-      "watch_next": "Housing access: Look for current eligibility, referral contacts, capacity and application instructions in the linked program information."
+      "watch_next": "Housing access: Look for current eligibility, referral contacts, capacity and application instructions in the linked program information. The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
     },
     {
       "key": "healthcare_system",
@@ -71,7 +73,7 @@
       "key": "employment",
       "name": "Employment",
       "story_ids": [
-        "0cea4256cfed0737e6e3"
+        "e3788ea7cf9ad01d27e9"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, military spouses, employers and workforce partners",
@@ -94,6 +96,18 @@
       ]
     },
     {
+      "id": "b0b7523da109ee3054a6",
+      "title": "Tricare for Life and Medicare at 65: Retiree Guide",
+      "source_host": "www.military.com",
+      "source_url": "https://www.military.com/insurance/tricare-for-life-medicare-65-military-retirees-guide",
+      "source_published_at": "2026-12-21",
+      "content_label": "Recent source context",
+      "excerpt": "Tricare for Life and Medicare at 65: how military retirees enroll in Parts A and B, avoid Part B penalties and coordinate prescriptions and claims.",
+      "domains": [
+        "benefits"
+      ]
+    },
+    {
       "id": "e3788ea7cf9ad01d27e9",
       "title": "Winter Edition 2026 State of the Military Family® Video Newsletter",
       "source_host": "www.militaryfamily.org",
@@ -103,7 +117,8 @@
       "excerpt": "NMFA’s winter newsletter highlights government funding concerns, TRICARE access, military spouse employment, and advocacy priorities heading into 2027.",
       "domains": [
         "military_family_readiness",
-        "healthcare_system"
+        "healthcare_system",
+        "employment"
       ]
     },
     {
@@ -132,15 +147,15 @@
       ]
     },
     {
-      "id": "0cea4256cfed0737e6e3",
-      "title": "Pentagon embraces generative AI but results remain unclear, review says",
-      "source_host": "www.armytimes.com",
-      "source_url": "https://www.armytimes.com/news/pentagon-congress/2026/12/21/pentagon-embraces-generative-ai-but-results-remain-unclear",
+      "id": "157686e0a2c322be6c81",
+      "title": "Insider puts Pentagon on blast after troops forced to live in moldy housing",
+      "source_host": "www.rawstory.com",
+      "source_url": "https://www.rawstory.com/pentagon-moldy-housing",
       "source_published_at": "2026-12-21",
       "content_label": "Recent source context",
-      "excerpt": "The Pentagon reported widespread use of AI tools across its workforce, but offered little evidence of improved services.",
+      "excerpt": "More than 5,000 service members have been pulled from emergency barracks conditions as the Pentagon, under Defense Secretary Pete Hegseth, overhauls its emergency housing policy.A ...",
       "domains": [
-        "employment"
+        "housing_stability"
       ]
     }
   ]
