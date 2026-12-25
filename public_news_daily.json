@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-24",
-  "generated_at": "2026-12-24T19:36:50.530009+00:00",
+  "as_of": "2026-12-25",
+  "generated_at": "2026-12-25T19:25:50.086199+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -10,21 +10,20 @@
       "key": "benefits",
       "name": "Benefits",
       "story_ids": [
-        "215a57b87f7b779fcbd8",
-        "b0b7523da109ee3054a6"
+        "215a57b87f7b779fcbd8"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, dependents and benefits-navigation teams",
       "domain_context": "Benefits navigation can connect eligible households with support across several services.",
       "planning_option": "Review unresolved applications and referral handoffs before promising payment or eligibility.",
-      "watch_next": "Benefits updates: Look for official VA rate-table revisions, effective dates and affected payment categories; a reference page alone does not announce a change. The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
+      "watch_next": "Benefits updates: Look for official VA rate-table revisions, effective dates and affected payment categories; a reference page alone does not announce a change."
     },
     {
       "key": "military_family_readiness",
       "name": "Military Family Readiness",
       "story_ids": [
-        "a6edaee3d37c5b3a4c53",
-        "db624a692e0e37551352"
+        "1d383b0ce52a0da5fa85",
+        "a6edaee3d37c5b3a4c53"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -60,14 +59,12 @@
     {
       "key": "healthcare_system",
       "name": "Healthcare System",
-      "story_ids": [
-        "b0b7523da109ee3054a6"
-      ],
-      "coverage_status": "selected_context",
+      "story_ids": [],
+      "coverage_status": "no_suitable_story",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
       "domain_context": "Care access should be considered alongside housing continuity and family support.",
       "planning_option": "Check care-navigation handoffs and current service availability with the provider before changing referrals.",
-      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
+      "watch_next": "No source-backed follow-up can be specified from the material available for this domain."
     },
     {
       "key": "employment",
@@ -94,16 +91,15 @@
       ]
     },
     {
-      "id": "b0b7523da109ee3054a6",
-      "title": "Tricare for Life and Medicare at 65: Retiree Guide",
-      "source_host": "www.military.com",
-      "source_url": "https://www.military.com/insurance/tricare-for-life-medicare-65-military-retirees-guide",
-      "source_published_at": "2026-12-21",
+      "id": "1d383b0ce52a0da5fa85",
+      "title": "How an iconic White House Christmas tradition honors fallen troops",
+      "source_host": "www.foxnews.com",
+      "source_url": "https://www.foxnews.com/politics/iconic-white-house-christmas-tradition-honors-fallen-troops",
+      "source_published_at": "2026-12-24",
       "content_label": "Recent source context",
-      "excerpt": "Tricare for Life and Medicare at 65: how military retirees enroll in Parts A and B, avoid Part B penalties and coordinate prescriptions and claims.",
+      "excerpt": "The 18-foot White House Christmas tree honors Gold Star Families with 5,000 gold stars, delivered by Army veteran and FedEx Freight driver Chuck Jensen.",
       "domains": [
-        "benefits",
-        "healthcare_system"
+        "military_family_readiness"
       ]
     },
     {
@@ -112,20 +108,8 @@
       "source_host": "www.militarytimes.com",
       "source_url": "https://www.militarytimes.com/news/your-military/2026/12/24/a-christmas-mission-military-spouse-puts-a-bow-on-white-house-tradition",
       "source_published_at": "2026-12-24",
-      "content_label": "Published on report date",
-      "excerpt": "It takes a small army to decorate the White House for Christmas, and Air Force wife and designer Nicole Barber-White has joined the ranks six ...",
-      "domains": [
-        "military_family_readiness"
-      ]
-    },
-    {
-      "id": "db624a692e0e37551352",
-      "title": "Military Families Report Holiday Stress and Financial Strain in New Blue Star Families Poll",
-      "source_host": "bluestarfam.org",
-      "source_url": "https://bluestarfam.org/news/press/military-families-report-holiday-stress-and-financial-strain-in-new-blue-star-families-poll",
-      "source_published_at": "2026-12-21",
       "content_label": "Recent source context",
-      "excerpt": "New data finds military families are scaling back gifts to keep up with bills, groceries and rent December 21, 2026 Military families are heading into ...",
+      "excerpt": "It takes a small army to decorate the White House for Christmas, and Air Force wife and designer Nicole Barber-White has joined the ranks six ...",
       "domains": [
         "military_family_readiness"
       ]
@@ -148,7 +132,7 @@
       "source_host": "www.militarytimes.com",
       "source_url": "https://www.militarytimes.com/veterans/2026/12/24/how-a-3-person-nonprofit-became-new-jerseys-first-responder-for-homelessness",
       "source_published_at": "2026-12-24",
-      "content_label": "Published on report date",
+      "content_label": "Recent source context",
       "excerpt": "The nonprofit assists veterans off the streets and into hotel rooms the same day they call. Calls rise over the holidays, the group's co-founder said.",
       "domains": [
         "housing_stability"
