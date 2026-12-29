@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-28",
-  "generated_at": "2026-12-28T23:29:55.169324+00:00",
+  "as_of": "2026-12-29",
+  "generated_at": "2026-12-29T20:54:11.296717+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -10,8 +10,8 @@
       "key": "benefits",
       "name": "Benefits",
       "story_ids": [
-        "a4d7a8702998b2bc2e2e",
-        "6d1be967ba0d2fcc1c03"
+        "2845a93752a073cc8bab",
+        "2a141f686575860144a5"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, dependents and benefits-navigation teams",
@@ -23,8 +23,8 @@
       "key": "military_family_readiness",
       "name": "Military Family Readiness",
       "story_ids": [
-        "db624a692e0e37551352",
-        "88b0f5863c181175100b"
+        "5cb640f8f2c9a68d1802",
+        "db624a692e0e37551352"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -36,7 +36,7 @@
       "key": "cost_of_living",
       "name": "Cost of Living",
       "story_ids": [
-        "db624a692e0e37551352"
+        "2a141f686575860144a5"
       ],
       "coverage_status": "selected_context",
       "audience": "Military and veteran households; assistance providers",
@@ -60,7 +60,7 @@
       "key": "healthcare_system",
       "name": "Healthcare System",
       "story_ids": [
-        "88b0f5863c181175100b"
+        "5cb640f8f2c9a68d1802"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
@@ -81,27 +81,41 @@
   ],
   "stories": [
     {
-      "id": "a4d7a8702998b2bc2e2e",
-      "title": "statements issued by Defense Secretary Pete Hegseth",
-      "source_host": "x.com",
-      "source_url": "https://x.com/PeteHegseth/status/2137452257545207871?s=20",
-      "source_published_at": "2026-12-28",
+      "id": "2845a93752a073cc8bab",
+      "title": "Trump signs sweeping veterans legislation into law",
+      "source_host": "www.militarytimes.com",
+      "source_url": "https://www.militarytimes.com/video/2026/12/29/trump-signs-sweeping-veterans-legislation-into-law-2",
+      "source_published_at": "2026-12-29",
       "content_label": "Published on report date",
-      "excerpt": ". The Pentagon did not respond to a separate request for comment by publication. ]]> Troops set to lose military special pay this week https://www.militarytimes.com/pay-benefits/2026/12/28/troops-set-to-lose-military-special-pay-this-week/ ...",
+      "excerpt": "President Donald Trump signed the Major Richard Star Take Care of America’s Veterans Act⁠, which ends restrictions on military retirement pay for combat-disabled veterans and ...",
       "domains": [
         "benefits"
       ]
     },
     {
-      "id": "6d1be967ba0d2fcc1c03",
-      "title": "Trump signs sweeping veterans legislation into law",
-      "source_host": "www.militarytimes.com",
-      "source_url": "https://www.militarytimes.com/veterans/2026/12/28/trump-signs-sweeping-veterans-legislation-into-law",
-      "source_published_at": "2026-12-28",
+      "id": "2a141f686575860144a5",
+      "title": "How military pay, personnel and benefits changed in 2026",
+      "source_host": "federalnewsnetwork.com",
+      "source_url": "https://federalnewsnetwork.com/defense-main/2026/12/how-military-pay-personnel-and-benefits-changed-in-2026",
+      "source_published_at": "2026-12-29",
       "content_label": "Published on report date",
-      "excerpt": "In part, the bill ends restrictions on military retirement pay for combat-disabled veterans, as well as survivor compensation for spouses who remarry before age 55.",
+      "excerpt": "Experts weighed in on the Defense Department's top changes of the year, from staff cuts to compensation.",
       "domains": [
-        "benefits"
+        "benefits",
+        "cost_of_living"
+      ]
+    },
+    {
+      "id": "5cb640f8f2c9a68d1802",
+      "title": "Trump signs bill expanding veteran benefits",
+      "source_host": "biztoc.com",
+      "source_url": "https://biztoc.com/x/d643079e3e7867ff",
+      "source_published_at": "2026-12-28",
+      "content_label": "Recent source context",
+      "excerpt": "United States President Donald Trump signed the Major Richard Star Take Care of America's Veterans Act into law on Monday, legislation aimed at expanding health ...",
+      "domains": [
+        "military_family_readiness",
+        "healthcare_system"
       ]
     },
     {
@@ -113,21 +127,7 @@
       "content_label": "Recent source context",
       "excerpt": "New data finds military families are scaling back gifts to keep up with bills, groceries and rent December 21, 2026 Military families are heading into ...",
       "domains": [
-        "military_family_readiness",
-        "cost_of_living"
-      ]
-    },
-    {
-      "id": "88b0f5863c181175100b",
-      "title": "Sen. Jerry Moran",
-      "source_host": "www.veterans.senate.gov",
-      "source_url": "https://www.veterans.senate.gov/2026/12/signed-into-law-sen-moran-s-legislation-to-support-millions-of-veterans-servicemembers-caregivers-survivors-families",
-      "source_published_at": "2026-12-28",
-      "content_label": "Published on report date",
-      "excerpt": ", R-Kan., chairman of the Senate Veterans’ Affairs Committee. “Our next job is making sure every family this law was written for knows about it ...",
-      "domains": [
-        "military_family_readiness",
-        "healthcare_system"
+        "military_family_readiness"
       ]
     },
     {
