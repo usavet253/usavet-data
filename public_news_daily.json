@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-29",
-  "generated_at": "2026-12-29T20:54:11.296717+00:00",
+  "as_of": "2026-12-30",
+  "generated_at": "2026-12-30T20:23:23.974968+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -10,8 +10,8 @@
       "key": "benefits",
       "name": "Benefits",
       "story_ids": [
-        "2845a93752a073cc8bab",
-        "2a141f686575860144a5"
+        "91002c9a909547c25a5a",
+        "796d0cc697e336e5a7b0"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, dependents and benefits-navigation teams",
@@ -36,7 +36,7 @@
       "key": "cost_of_living",
       "name": "Cost of Living",
       "story_ids": [
-        "2a141f686575860144a5"
+        "db624a692e0e37551352"
       ],
       "coverage_status": "selected_context",
       "audience": "Military and veteran households; assistance providers",
@@ -48,19 +48,19 @@
       "key": "housing_stability",
       "name": "Housing Stability",
       "story_ids": [
-        "3855a3ce5e911b062485"
+        "db624a692e0e37551352"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans facing housing instability; housing and community partners",
       "domain_context": "Housing support can connect rental assistance with care and case management.",
       "planning_option": "Confirm local housing referral routes, eligibility and available capacity with the responsible provider.",
-      "watch_next": "Housing access: Look for current eligibility, referral contacts, capacity and application instructions in the linked program information."
+      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
     },
     {
       "key": "healthcare_system",
       "name": "Healthcare System",
       "story_ids": [
-        "5cb640f8f2c9a68d1802"
+        "91002c9a909547c25a5a"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
@@ -81,28 +81,28 @@
   ],
   "stories": [
     {
-      "id": "2845a93752a073cc8bab",
-      "title": "Trump signs sweeping veterans legislation into law",
-      "source_host": "www.militarytimes.com",
-      "source_url": "https://www.militarytimes.com/video/2026/12/29/trump-signs-sweeping-veterans-legislation-into-law-2",
-      "source_published_at": "2026-12-29",
-      "content_label": "Published on report date",
-      "excerpt": "President Donald Trump signed the Major Richard Star Take Care of America’s Veterans Act⁠, which ends restrictions on military retirement pay for combat-disabled veterans and ...",
+      "id": "91002c9a909547c25a5a",
+      "title": "VA Benefits: Veterans Get Major Boost in Support as Trump Signs Bill",
+      "source_host": "biztoc.com",
+      "source_url": "https://biztoc.com/x/9989321bcdadf153",
+      "source_published_at": "2026-12-28",
+      "content_label": "Recent source context",
+      "excerpt": "President Donald Trump signed legislation Monday expanding financial benefits and access to healthcare for American veterans and their families. The Major Richard Star Take Care ...",
       "domains": [
-        "benefits"
+        "benefits",
+        "healthcare_system"
       ]
     },
     {
-      "id": "2a141f686575860144a5",
-      "title": "How military pay, personnel and benefits changed in 2026",
-      "source_host": "federalnewsnetwork.com",
-      "source_url": "https://federalnewsnetwork.com/defense-main/2026/12/how-military-pay-personnel-and-benefits-changed-in-2026",
+      "id": "796d0cc697e336e5a7b0",
+      "title": "Trump signs sweeping veterans legislation into law",
+      "source_host": "www.armytimes.com",
+      "source_url": "https://www.armytimes.com/video/2026/12/29/trump-signs-sweeping-veterans-legislation-into-law-2",
       "source_published_at": "2026-12-29",
-      "content_label": "Published on report date",
-      "excerpt": "Experts weighed in on the Defense Department's top changes of the year, from staff cuts to compensation.",
+      "content_label": "Recent source context",
+      "excerpt": "President Donald Trump signed the Major Richard Star Take Care of America’s Veterans Act⁠, which ends restrictions on military retirement pay for combat-disabled veterans and ...",
       "domains": [
-        "benefits",
-        "cost_of_living"
+        "benefits"
       ]
     },
     {
@@ -114,8 +114,7 @@
       "content_label": "Recent source context",
       "excerpt": "United States President Donald Trump signed the Major Richard Star Take Care of America's Veterans Act into law on Monday, legislation aimed at expanding health ...",
       "domains": [
-        "military_family_readiness",
-        "healthcare_system"
+        "military_family_readiness"
       ]
     },
     {
@@ -127,18 +126,8 @@
       "content_label": "Recent source context",
       "excerpt": "New data finds military families are scaling back gifts to keep up with bills, groceries and rent December 21, 2026 Military families are heading into ...",
       "domains": [
-        "military_family_readiness"
-      ]
-    },
-    {
-      "id": "3855a3ce5e911b062485",
-      "title": "HUD-VASH - VA Homeless Programs",
-      "source_host": "department.va.gov",
-      "source_url": "https://department.va.gov/homeless/hud-vash",
-      "source_published_at": "2026-04-02",
-      "content_label": "Background / reference",
-      "excerpt": "The Housing and Urban Development-VA Supportive Housing (HUD-VASH) program offers veteran housing assistance through a VA housing voucher program that pairs HUD rental support with ...",
-      "domains": [
+        "military_family_readiness",
+        "cost_of_living",
         "housing_stability"
       ]
     }
