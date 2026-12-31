@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-30",
-  "generated_at": "2026-12-30T20:23:23.974968+00:00",
+  "as_of": "2026-12-31",
+  "generated_at": "2026-12-31T20:41:14.292786+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -10,8 +10,8 @@
       "key": "benefits",
       "name": "Benefits",
       "story_ids": [
-        "91002c9a909547c25a5a",
-        "796d0cc697e336e5a7b0"
+        "d387e2f08ab73342b44a",
+        "2a141f686575860144a5"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, dependents and benefits-navigation teams",
@@ -23,8 +23,8 @@
       "key": "military_family_readiness",
       "name": "Military Family Readiness",
       "story_ids": [
-        "5cb640f8f2c9a68d1802",
-        "db624a692e0e37551352"
+        "971e53b708058769c87e",
+        "5cb640f8f2c9a68d1802"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -36,7 +36,7 @@
       "key": "cost_of_living",
       "name": "Cost of Living",
       "story_ids": [
-        "db624a692e0e37551352"
+        "2a141f686575860144a5"
       ],
       "coverage_status": "selected_context",
       "audience": "Military and veteran households; assistance providers",
@@ -47,20 +47,18 @@
     {
       "key": "housing_stability",
       "name": "Housing Stability",
-      "story_ids": [
-        "db624a692e0e37551352"
-      ],
-      "coverage_status": "selected_context",
+      "story_ids": [],
+      "coverage_status": "no_suitable_story",
       "audience": "Veterans facing housing instability; housing and community partners",
       "domain_context": "Housing support can connect rental assistance with care and case management.",
       "planning_option": "Confirm local housing referral routes, eligibility and available capacity with the responsible provider.",
-      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
+      "watch_next": "No source-backed follow-up can be specified from the material available for this domain."
     },
     {
       "key": "healthcare_system",
       "name": "Healthcare System",
       "story_ids": [
-        "91002c9a909547c25a5a"
+        "d1c99ee61d6114c7e285"
       ],
       "coverage_status": "selected_context",
       "audience": "Veterans, caregivers and healthcare-navigation teams",
@@ -71,38 +69,52 @@
     {
       "key": "employment",
       "name": "Employment",
-      "story_ids": [],
-      "coverage_status": "no_suitable_story",
+      "story_ids": [
+        "175df1b485cb3fd2c0db"
+      ],
+      "coverage_status": "selected_context",
       "audience": "Veterans, military spouses, employers and workforce partners",
       "domain_context": "Career mobility can connect workforce policy, employers and military-family support.",
       "planning_option": "Check licensing and credential-transfer requirements in the relevant state before advising a career move.",
-      "watch_next": "No source-backed follow-up can be specified from the material available for this domain."
+      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
     }
   ],
   "stories": [
     {
-      "id": "91002c9a909547c25a5a",
-      "title": "VA Benefits: Veterans Get Major Boost in Support as Trump Signs Bill",
-      "source_host": "biztoc.com",
-      "source_url": "https://biztoc.com/x/9989321bcdadf153",
-      "source_published_at": "2026-12-28",
-      "content_label": "Recent source context",
-      "excerpt": "President Donald Trump signed legislation Monday expanding financial benefits and access to healthcare for American veterans and their families. The Major Richard Star Take Care ...",
-      "domains": [
-        "benefits",
-        "healthcare_system"
-      ]
-    },
-    {
-      "id": "796d0cc697e336e5a7b0",
+      "id": "d387e2f08ab73342b44a",
       "title": "Trump signs sweeping veterans legislation into law",
-      "source_host": "www.armytimes.com",
-      "source_url": "https://www.armytimes.com/video/2026/12/29/trump-signs-sweeping-veterans-legislation-into-law-2",
+      "source_host": "www.marinecorpstimes.com",
+      "source_url": "https://www.marinecorpstimes.com/video/2026/12/29/trump-signs-sweeping-veterans-legislation-into-law-2",
       "source_published_at": "2026-12-29",
       "content_label": "Recent source context",
       "excerpt": "President Donald Trump signed the Major Richard Star Take Care of America’s Veterans Act⁠, which ends restrictions on military retirement pay for combat-disabled veterans and ...",
       "domains": [
         "benefits"
+      ]
+    },
+    {
+      "id": "2a141f686575860144a5",
+      "title": "How military pay, personnel and benefits changed in 2026",
+      "source_host": "federalnewsnetwork.com",
+      "source_url": "https://federalnewsnetwork.com/defense-main/2026/12/how-military-pay-personnel-and-benefits-changed-in-2026",
+      "source_published_at": "2026-12-29",
+      "content_label": "Recent source context",
+      "excerpt": "Experts weighed in on the Defense Department's top changes of the year, from staff cuts to compensation.",
+      "domains": [
+        "benefits",
+        "cost_of_living"
+      ]
+    },
+    {
+      "id": "971e53b708058769c87e",
+      "title": "Veteran, Gold Star wife advocates for lung education after losing husband to cancer",
+      "source_host": "militaryfamilies.com",
+      "source_url": "https://militaryfamilies.com/military-health/veteran-gold-star-wife-advocates-for-lung-education-after-losing-husband-to-cancer",
+      "source_published_at": "2026-12-31",
+      "content_label": "Published on report date",
+      "excerpt": "Kari Dennison has lived and breathed the military nearly her whole life as an Army brat, Navy officer, Navy spouse and Coast Guard parent. She ...",
+      "domains": [
+        "military_family_readiness"
       ]
     },
     {
@@ -118,17 +130,27 @@
       ]
     },
     {
-      "id": "db624a692e0e37551352",
-      "title": "Military Families Report Holiday Stress and Financial Strain in New Blue Star Families Poll",
-      "source_host": "bluestarfam.org",
-      "source_url": "https://bluestarfam.org/news/press/military-families-report-holiday-stress-and-financial-strain-in-new-blue-star-families-poll",
-      "source_published_at": "2026-12-21",
+      "id": "d1c99ee61d6114c7e285",
+      "title": "Map Shows States That Could Get New VA Hospitals Under Trump's Veterans Law",
+      "source_host": "biztoc.com",
+      "source_url": "https://biztoc.com/x/c4eef49bb037f15d",
+      "source_published_at": "2026-12-30",
       "content_label": "Recent source context",
-      "excerpt": "New data finds military families are scaling back gifts to keep up with bills, groceries and rent December 21, 2026 Military families are heading into ...",
+      "excerpt": "Four U.S. states could get new hospitals and medical centers for veterans after Donald Trump signed a benefits package into law to expand compensation, survivor ...",
       "domains": [
-        "military_family_readiness",
-        "cost_of_living",
-        "housing_stability"
+        "healthcare_system"
+      ]
+    },
+    {
+      "id": "175df1b485cb3fd2c0db",
+      "title": "Resiliency training belongs in military transition programs",
+      "source_host": "www.militarytimes.com",
+      "source_url": "https://www.militarytimes.com/opinion/2026/12/31/resiliency-training-belongs-in-military-transition-programs",
+      "source_published_at": "2026-12-31",
+      "content_label": "Published on report date",
+      "excerpt": "TAP treats transition mostly as a paperwork and employment problem. For a lot of people, the harder part is personal, writes a former Air Force ...",
+      "domains": [
+        "employment"
       ]
     }
   ]
