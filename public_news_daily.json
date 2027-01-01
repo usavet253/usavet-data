@@ -1,8 +1,8 @@
 {
   "schema_version": "1.0.0",
   "artifact_type": "public_news_daily",
-  "as_of": "2026-12-31",
-  "generated_at": "2026-12-31T20:41:14.292786+00:00",
+  "as_of": "2027-01-01",
+  "generated_at": "2027-01-01T20:57:08.138150+00:00",
   "editorial_status": "automated_selection_for_review",
   "coverage_note": "Selected source context, not independent verification. Publication dates are distinct from the report date. Planning options are editorial follow-up suggestions.",
   "domains": [
@@ -24,7 +24,7 @@
       "name": "Military Family Readiness",
       "story_ids": [
         "971e53b708058769c87e",
-        "5cb640f8f2c9a68d1802"
+        "db624a692e0e37551352"
       ],
       "coverage_status": "selected_context",
       "audience": "Military households, spouses and family-support organizations",
@@ -47,12 +47,14 @@
     {
       "key": "housing_stability",
       "name": "Housing Stability",
-      "story_ids": [],
-      "coverage_status": "no_suitable_story",
+      "story_ids": [
+        "db624a692e0e37551352"
+      ],
+      "coverage_status": "selected_context",
       "audience": "Veterans facing housing instability; housing and community partners",
       "domain_context": "Housing support can connect rental assistance with care and case management.",
       "planning_option": "Confirm local housing referral routes, eligibility and available capacity with the responsible provider.",
-      "watch_next": "No source-backed follow-up can be specified from the material available for this domain."
+      "watch_next": "The captured excerpt does not establish a specific follow-up. Review the linked source for dated commitments or unanswered questions."
     },
     {
       "key": "healthcare_system",
@@ -111,22 +113,23 @@
       "source_host": "militaryfamilies.com",
       "source_url": "https://militaryfamilies.com/military-health/veteran-gold-star-wife-advocates-for-lung-education-after-losing-husband-to-cancer",
       "source_published_at": "2026-12-31",
-      "content_label": "Published on report date",
+      "content_label": "Recent source context",
       "excerpt": "Kari Dennison has lived and breathed the military nearly her whole life as an Army brat, Navy officer, Navy spouse and Coast Guard parent. She ...",
       "domains": [
         "military_family_readiness"
       ]
     },
     {
-      "id": "5cb640f8f2c9a68d1802",
-      "title": "Trump signs bill expanding veteran benefits",
-      "source_host": "biztoc.com",
-      "source_url": "https://biztoc.com/x/d643079e3e7867ff",
-      "source_published_at": "2026-12-28",
+      "id": "db624a692e0e37551352",
+      "title": "Military Families Report Holiday Stress and Financial Strain in New Blue Star Families Poll",
+      "source_host": "bluestarfam.org",
+      "source_url": "https://bluestarfam.org/news/press/military-families-report-holiday-stress-and-financial-strain-in-new-blue-star-families-poll",
+      "source_published_at": "2026-12-21",
       "content_label": "Recent source context",
-      "excerpt": "United States President Donald Trump signed the Major Richard Star Take Care of America's Veterans Act into law on Monday, legislation aimed at expanding health ...",
+      "excerpt": "New data finds military families are scaling back gifts to keep up with bills, groceries and rent December 21, 2026 Military families are heading into ...",
       "domains": [
-        "military_family_readiness"
+        "military_family_readiness",
+        "housing_stability"
       ]
     },
     {
@@ -147,7 +150,7 @@
       "source_host": "www.militarytimes.com",
       "source_url": "https://www.militarytimes.com/opinion/2026/12/31/resiliency-training-belongs-in-military-transition-programs",
       "source_published_at": "2026-12-31",
-      "content_label": "Published on report date",
+      "content_label": "Recent source context",
       "excerpt": "TAP treats transition mostly as a paperwork and employment problem. For a lot of people, the harder part is personal, writes a former Air Force ...",
       "domains": [
         "employment"
